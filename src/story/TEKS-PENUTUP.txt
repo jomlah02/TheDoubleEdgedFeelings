@@ -1,0 +1,8 @@
+# Tiga teks filosofi di akhir cerita, tampil satu per satu sebelum perkenalan karakter.
+# Satu baris = satu layar. Format: teks Indonesia || teks Inggris
+# Baris yang diawali tanda # tidak ditampilkan.
+
+Perasaan itu bermata 2 berdasarkan sudut pandang tiap orang. || Feelings are double-edged, depending on each person's point of view.
+Perasaan itu memang lahir sebagai bentuk perlindungan diri, meski tidak selalu menyelamatkan. || Feelings are indeed born as a way of protecting ourselves, even if they do not always save us.
+Pematangan karakter ditentukan umur itu bukan omong kosong... || It is not just empty talk that age is what matures a person...
+Karena umur adalah bentuk bukti waktu kita telah mengumpulkan pengalaman dalam berperasaan. || Because age is proof of the time we have spent gathering experience in feeling.

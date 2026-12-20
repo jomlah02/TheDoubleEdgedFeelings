@@ -1,0 +1,1132 @@
+# TDEF — naskah bagian 3: kelas 9 sampai perpisahan
+
+%% Bab 5: Akhir dan Baru || Chapter 5: Endings and Beginnings
+
+=== renggang | Tidak lagi berempat || No Longer Four
+@scene corridor dusk music=none amb=hall via=tiles
+# Pulang bareng, tapi sudah berjauhan. Lalu Yuliste pergi.
+@film 370 400 tahan v=.8
+@music comfort
+(yuer).think: Relio dan Yuliste makin lama makin renggang. Pada akhirnya mereka putus. || Relio and Yuliste kept drifting apart. In the end, they broke up.
+@film 400 415 tahan v=.6
+(yuer).neutral: Kapan tepatnya, aku nggak ingat. Yang aku ingat, sejak itu kami nggak pernah kumpul berempat lagi. || I don't remember exactly when. What I do remember is that the four of us never hung out together again.
+@wait 0.6
+@scene relio_night none music=comfort amb=night via=fade
+@put relio 90 right seat y=126
+@put yuer 128 left seat y=126
+@anim relio sitsad
+@wait 1.2
+relio.sad: Sepi ya, Er. || Quiet, huh, Er.
+yuer.neutral: Berdua juga udah rame, kalau orangnya lu. || Two's already a crowd when one of them's you.
+relio.force: Itu pujian apa keluhan? || Is that a compliment or a complaint?
+yuer.tease: Dua-duanya. || Both.
+@wait 0.5
+yuer.neutral: Main, nggak? || Wanna play?
+@anim relio sitlaugh
+@emote relio note
+relio.happy: Main. || Let's play.
+@wait 0.4
+
+=== kelas9_awal | Kelas 9D || Class 9D
+@cover tiles
+@card | Kelas 9 || Grade 9
+  - Kelas 9D || Class 9D
+@scene corridor morning music=friends amb=hall via=tiles
+@put yuer 60 right
+@put relio 34 right
+@put yuli 350 right
+@put olivica 376 left
+@put gracyna 402 left
+@put denio 250 right
+@put thioson 276 left
+@put n1 480 right pace=450:510
+@put n5 650 left pace=620:690
+@follow relio
+@wait 0.3
+@explore | Jalan ke kelas 9D || Walk to class 9D
+  spot denio at=denio | Denio dan Thioson || Denio and Thioson
+    denio.happy: Woi! Sekelas lagi kita di 9D! Kenalin nih, Thioson. || Yo! We're classmates again in 9D! Meet Thioson.
+    thioson.happy: Halo, gw Thioson Berldigro. Panggil gw Thioson aja. || Hi, I'm Thioson Berldigro. Just call me Thioson.
+    relio.neutral: Gw Relio, gw yang lebih ganteng dari yang diceritain. || I'm Relio. Better-looking than whatever he told you.
+    thioson.laugh: Denio belum cerita apa-apa Bro. || Denio hasn't told me anything, bro.
+    denio.laugh: HAHAHA! || HAHAHA!
+  spot yuli at=yuli | Yuliste || Yuliste
+    @emote relio ... &
+    yuli.neutral: Oh. Hai, Yuer. || Oh. Hi, Yuer.
+    yuer.neutral: Hai, Yul. Masih gambar? || Hi, Yul. Still drawing?
+    yuli.happy: Masih nih, nyoba pake warna lain. || Still am. I'm trying out other colors.
+    relio.shy: Halo Yul... || Hi Yul...
+    yuli.shy: I-iya, halo juga El... || O-oh, hi, El...
+    gracyna.happy: Dia yang bikin mading kelas kami bagus. || She's the reason our class board looks good.
+    yuer.neutral: Kelas! || Classy!
+    relio.shy: Gila, gw boleh bangga sama lu ga? walau gw ga ngapa-ngapain... || Damn, can I be proud of you? Even though I didn't do anything...
+    yuli.surprised: ... || ...
+    yuli.shy: B-Boleh dong... || O-of course you can...
+    olivica.happy: Yul, ayo, keburu bel. || Yul, come on, the bell's about to ring.
+    (yuer).think: Dia sudah punya teman-teman baru. Aku senang melihatnya. || She had new friends now. I was glad to see it.
+  spot mading x=522 y=26 | Mading || Notice board
+    *: Lomba kebersihan kelas. 9D belum pernah menang. Belum pernah ikut juga. || Class cleanliness contest. 9D has never won. 9D has never entered, either.
+  spot kelas x=577 y=40 goal | Masuk 9D || Enter 9D
+    @sfx door
+relio.happy: Er, beneran sekelas lagi kita. || Er, we really are in the same class again.
+yuer.happy: Sial amat gw. || Just my luck.
+relio.laugh: Sama-sama! || You're welcome!
+
+=== remyne | Yang tak diundang || The uninvited one
+@scene class9 none music=friends amb=class via=blinds fx=dust
+@put yuer 132 right seat behind y=136
+@anim yuer work
+@put relio 470 left
+@put n1 496 left
+@put n7 256 right seat behind y=136
+@put remyne 320 left
+@wait 0.4
+(yuer).neutral: Remyne Chidorenora. Dua tahun satu sekolah, dan gw hampir nggak pernah dengar suaranya. || Remyne Chidorenora. Two years at the same school, and I'd barely ever heard his voice.
+@walk remyne 176
+@emote remyne sweat
+remyne.shy: Yuervantio, ya? || You're Yuervantio, right?
+yuer.neutral: Iya? || Yes?
+remyne.shy: Aku panggil Yuer aja ye. Aku Remyne, kamu suka biologi kan? || I'll just call you Yuer, okay? I'm Remyne. You like biology, right?
+yuer.happy: Suka, kamu suku juga? atau mau nanya? || I do. You too? Or did you want to ask something?
+remyne.happy: Iya, aku juga suka biologi sama matematika juga. || Yeah, I like biology too. Math as well.
+remyne.think: Aku lagi kepikiran satu hal. Kenapa gen resesif bisa muncul lagi padahal orang tuanya nggak kelihatan punya? || There's something I've been thinking about. Why can a recessive gene show up again when neither parent seems to have it?
+@choice
+  - Karena orang tuanya cuma pembawa || Because the parents are just carriers
+    yuer.happy: Soalnya dua-duanya pembawa, kalau kebetulan ketemu pasangannya, muncul lagi. || Because both of them are carriers. If the two happen to meet, it shows up again.
+    remyne.happy: Nah! Satu banding empat. || Right! One in four.
+  - Kamu duluan, aku mau dengar || You first, I want to hear it
+    yuer.neutral: Menurut kamu gimana? || What do you think?
+    remyne.think: Dua-duanya pembawa. Peluangnya satu banding empat. || Both of them are carriers. The odds are one in four.
+    yuer.happy: Pas. || Exactly.
+yuer.happy: Jadi nggak hilang, cuma nggak kelihatan. || So it's not gone. It's just not showing.
+remyne.laugh: Sama kayak perasaan ya? || Same as feelings, huh?
+@emote yuer laugh
+yuer.laugh: Hahaha! Kelas bro... Emg lu ada pengalaman? || Hahaha! Smooth, bro... Speaking from experience?
+@emote remyne ...
+remyne.shy: Ada sih. Namanya Desyarah Yuandee, dipanggilnya Yuandee. || Kind of. Her name's Desyarah Yuandee. Everyone calls her Yuandee.
+@scene corridor memory music=comfort amb=hall via=fade
+@put yuan 430 right
+@put remyne 340 right
+@put n6 560 left
+@cam 396
+@anim yuan laugh
+remyne.think: Kelas 8 aku sekelas sama dia, di 8C. Orangnya manis, dan keliatan lebih dewasa dari yang lain. || We were classmates in 8th grade, in 8C. She's sweet, and she seemed more grown-up than everyone else.
+@walk remyne 398
+@anim yuan idle
+@face yuan left
+@emote yuan !
+@wait 0.5
+remyne.shy: Waktu itu aku nyatain perasaanku ke dia. || Back then, I told her how I felt.
+@wait 0.6
+remyne.force: Ditolak. Mentah-mentah. || Got rejected. Flat out.
+@anim remyne sad
+@put giboron 520 left
+@walk giboron 462
+@face yuan right
+@emote yuan note
+remyne.neutral: Dia milih orang lain. Giboron Dexterdam. || She chose someone else. Giboron Dexterdam.
+@walk giboron 600 &
+@walk yuan 572
+@wait 0.6
+@scene class9 none music=friends amb=class via=fade fx=dust
+@put yuer 132 right seat behind y=136
+@put relio 470 left
+@put n1 496 left
+@put n7 256 right seat behind y=136
+@put remyne 176 left
+yuer.sad: Waduh... terus sekarang? || Ouch... and now?
+remyne.think: Gamon, sampai kelas 9 ini. Masih suka, tapi rasanya udah ga sepekat dulu. || Still not over her, even now in 9th grade. I still like her, but it's not as strong as it used to be.
+yuer.neutral: Berarti bener kata lu. Ga hilang, cuma ga kelihatan. || So you were right. It's not gone. It's just not showing.
+remyne.laugh: Hahaha, iya juga ya. || Hahaha, guess so.
+remyne.neutral: Kamu di rumah biasanya ngapain? || What do you usually do at home?
+yuer.neutral: Lebih sering di Rumah orang sih, main game, kalo kamu? || Mostly at someone else's house, gaming. You?
+remyne.happy: Main game juga, sama... dengerin JKT48. || Gaming too, and... listening to JKT48.
+@emote yuer !
+yuer.surprised: Serius? || For real?
+@walk relio 214 run
+@emote relio !
+relio.surprised: SIAPA YANG NYEBUT JKT48? || WHO SAID JKT48?
+remyne.surprised: Dia... denger dari sana? || He heard that... from over there?
+yuer.laugh: Dia namanya Relio, sebenernya dia cuma pura-pura ga denger doang dari tadi biar keliatan kayak orang keren. || His name's Relio. He's only been pretending not to hear us this whole time so he'd look cool.
+@film 422 425.6 tahan v=.5
+relio.happy: Sini duduk, kita rapat. || Come sit. We're having a meeting.
+remyne.laugh: Rapat apaan? || A meeting about what?
+relio.neutral: Ga tau, tapi ini penting. || No idea, but it's important.
+@film tutup
+@anim remyne laugh
+@anim relio laugh
+@anim yuer sitlaugh
+@wait 0.8
+(yuer).happy: Jokes-nya separah Relio, pikirannya serapi buku catatan, dia langsung cocok. || His jokes were as bad as Relio's. His mind was as tidy as a notebook. He fit right in.
+
+=== mabar3 | Personel baru || The new member
+@scene relio_dusk none music=goofy amb=room via=wipe
+@put relio 90 right seat y=126
+@put yuer 122 right seat y=126
+@put remyne 154 left seat y=126
+@anim relio sitphone
+@anim yuer sitphone
+@anim remyne sitphone
+@wait 0.3
+relio.neutral: Aturan rumah ini cuma satu Re. || There's only one rule in this house, Re.
+remyne.neutral: Apa? || What is it?
+relio.happy: Yang kalah bilang "lag". || If you lose, you say "lag".
+remyne.think: Kalau yang kalah tiga-tiganya? || What if all three of us lose?
+relio.tease: Berarti gamenya masih dimasa pembaruan. || Then the game must still be updating.
+@game mabar with=relio,remyne t=38
+  @main maju relio at=3
+  @main lag relio at=10.6
+  @main mati relio at=11.2
+  @main ungu remyne at=19.2
+  @main fokus remyne at=20
+  @main ungu remyne at=23
+  @main ungu remyne at=27
+  @bark relio at=3 | Gw maju duluan ye! Liat cara gw membantai! || I'm going in first! Watch me wipe them out!
+  @bark remyne at=7 | Secara hitungan, jangan sendiri. || By the numbers, don't go alone.
+  @bark relio at=11 | LAG! || LAG!
+  @bark yuer at=15 | Mau bilang sengaja, tapi lu emang ga bisa maen. Gimana ya? || I'd say you did that on purpose, but you really just can't play.
+  @bark remyne at=20 | Yang ungu lima kali tembak, fokus disitu aja. || The purple ones take five shots. Focus on those.
+  @bark relio at=26 | Remyne udh ngitungin ternyata, anjay. || Remyne's actually been counting, whoa.
+  @bark yuer at=31 | Bagus! Dikit lagi! || Nice! Almost there!
+remyne.happy: Menang. || We won.
+relio.laugh: Keren banget gw yak. || I'm just that good.
+yuer.laugh: Lu mati duluan! || You died first!
+relio.neutral: keren banget pengorbanan gw. || What a noble sacrifice of mine.
+@anim relio sitlaugh
+@anim yuer sitlaugh
+@anim remyne sitlaugh
+@wait 0.6
+*: Jam kosong, awal istirahat, sepulang sekolah. Tidak setiap saat bertiga, tapi setiap kali bertiga, selalu begini. || Free periods, the start of breaks, after school. They weren't always all three together. But when they were, it was always like this.
+
+=== kelas9b | Berkunjung antar kelas || Visiting the class next door
+@scene corridor none music=friends amb=hall via=blinds
+@put yuer 540 left
+@put relio 566 left
+@put denio 300 right
+@put thioson 326 left
+@put divayne 130 right
+@put yuli 274 right
+@put yuan 410 right
+@put remyne 436 left
+@put loren 154 left
+@put varelia 180 left
+@follow relio
+@wait 0.3
+relio.neutral: Ke 9B, yuk. Denio sama Thioson lagi di sana nemuin Yuli, dan dia utang gorengan. || Let's go to 9B. Denio and Thioson are over there seeing Yuli, and he owes me fritters.
+@explore max=600 | Main ke 9B || Drop by 9B
+  spot yuan x=510 auto need | Remyne dan Yuandee || Remyne and Yuandee
+    @cam 430 0.8
+    yuan.neutral: Remyne, maaf ya waktu itu... || Remyne, I'm sorry about back then...
+    remyne.shy: Iya, gapapa kok. || It's okay, really.
+    @film 432 434.3 tahan v=.5
+    yuan.shy: Aku mau ngulang dari awal. Kalau aku bilang aku suka sama kamu, kamu mau terima ga? || I want to start over. If I said I like you, would you say yes?
+    @emote remyne !
+    remyne.surprised: ... || ...
+    (remyne).surprised: Tapi perasaan aku ke dia udah hampir ilang sih. Aku coba kasih kesempatan kedua deh. || But what I felt for her is almost gone. I'll try giving it a second chance.
+    @film 434.3 437.6 tahan v=.5
+    remyne.shy: Boleh kok... || Sure...
+    @emote yuan !
+    yuan.surprised: Serius? || Really?
+    @anim yuan laugh
+    @emote yuan heart
+    yuan.happy: Wahhh, makasih yaaa... || Waaah, thank youuu...
+    @film tutup
+    @emote relio note
+    @anim yuan idle
+  spot denio at=denio need | Denio dan Thioson || Denio and Thioson
+    denio.happy: Datang nagih ya? || Here to collect, huh?
+    relio.neutral: Bunganya dua risol. || Interest is two risols.
+    thioson.neutral: Dia bilang ke gw, lu yang utang. || He told me you owed HIM.
+    @emote denio sweat
+    denio.surprised: Lah, hujan. || Oh look, it's raining.
+    yuer.neutral: Kantin di dalam gedung Den... || The canteen's inside the building, Den...
+    thioson.laugh: Hahaha, ketahuan! || Hahaha, busted!
+  spot divayne at=divayne goal | Divayne || Divayne
+    @follow none
+    @cam 170 0.8
+    (yuer).surprised: Ada Loren juga. || Loren's there, too.
+    divayne.happy: Yuer! Nilai biologi minggu ini berapa? || Yuer! What'd you get in biology this week?
+    yuer.shy: Aman. || I'm good.
+    divayne.tease: "Aman" itu bukan nilai. || "Good" isn't a number.
+    yuer.laugh: Sembilan empat. || Ninety-four.
+    divayne.happy: Gw sembilan lima! || I got ninety-five!
+    @anim divayne cheer
+    loren.laugh: Kalian berdua pinter banget... || You two are so smart...
+    @anim divayne idle
+@emote yuer sweat
+(yuer).shy: Dia sekelas sama Divayne di 9C. Mereka teman biasa, sering bareng. || She's in 9C with Divayne. They're ordinary friends who hang out a lot.
+(yuer).think: Dan aku masih belum bisa biasa saja tiap dengar suaranya. || And I still couldn't stay calm whenever I heard her voice.
+divayne.tease: Yuer? kok kamu bengong. || Yuer? Why are you zoning out?
+yuer.force: Nggak, cuma lagi mikirin posisi ginjal. || I'm not. Just thinking about where the kidneys are.
+
+%% Bab 6: Kisah di Pancarelasi Iman || Chapter 6: A Story at Pancarelasi Iman
+
+=== berangkat | Pembagian Bus || Bus Assignments
+@cover tiles
+@card | Menjelang akhir masa sekolah || Near the end of our school days
+  - Rekreasi ke Pancarelasi Iman || A field trip to Pancarelasi Iman
+@scene gate morning music=friends amb=crowd via=tiles
+@put yuer 190 right fit=casual
+@put relio 330 left fit=casual
+@put remyne 356 left fit=casual
+@put michyia 480 left fit=casual
+@put loren 506 left fit=casual
+@put guru2 140 right fit=casual
+@put n1 60 right pace=30:100 fit=casual
+@put n6 430 right fit=casual
+@wait 0.3
+guru2: Pembagian busnya baru keluar ya. Cek nama masing-masing... || The bus assignments just came out. Check for your names...
+@explore | Cek pembagian bus || Check the bus assignments
+  spot guru at=guru2 need | Daftar bus || Bus list
+    @sfx paper
+    *: Bus 2: ..., Relio Fathur, .., Remyne Chidorenora, ... || Bus 2: ..., Relio Fathur, ..., Remyne Chidorenora, ...
+    *: Bus 3: ..., Yuervantio Garzarret, ... || Bus 3: ..., Yuervantio Garzarret, ...
+    yuer.sad: Yah, ga bareng mereka deh... || Aw, I'm not with them...
+  spot relio at=relio goal | Relio dan Remyne || Relio and Remyne
+    relio.sad: Kita beda bus, Er. || We're on different buses, Er.
+    remyne.neutral: Kita sebus tapi kursinya juga jauhan, El. || We're on the same bus, but our seats are far apart too, El.
+    yuer.force: Ya udah, barengan di sana aja. || Oh well, we'll hang out when we get there.
+    relio.think: Kalau bosen tinggal chat grup. || If you get bored, just text the group chat.
+    yuer.neutral: HP gw nggak ada kuota. || I've got no data on my phone.
+    relio.neutral: Berarti bosennya dinikmatin. || Then enjoy being bored.
+    remyne.happy: Nanti ketemu di gerbang masuknya yak. || Let's meet at the entrance later, okay?
+    @sfx bell
+
+=== bus | Jarak antara bangku dan hati || The distance between seats and hearts
+@scene bus none music=none amb=bus via=wipe
+@scroll 70
+@put yuer 154 right seat behind fit=casual y=134
+@put n6 94 right seat behind y=134 fit=casual
+@put n2 34 right seat behind y=134 fit=casual
+@put michyia 334 right seat behind fit=casual y=134
+@cam 180
+@zoom 1
+@wait 0.8
+(yuer).neutral: Nggak ada Relio, nggak ada Remyne, nggak ada kuota. || No Relio, no Remyne, no data.
+(yuer).think: Kursi sebelahku juga kosong. || The seat next to me is empty, too.
+@put loren 290 left fit=casual
+@walk loren 230
+loren.surprised: Eh. || Oh.
+@emote yuer !
+loren.shy: Nomor kursiku... di sini. || My seat number... it's this one.
+yuer.surprised: Oh... Serius? Silakan aja. || Oh... Really? Go ahead.
+@sit loren 214 y=134 behind
+@wait 1.4
+@emote yuer sweat
+@wait 0.8
+*: Beberapa kilometer pertama cuma diisi suara mesin. || For the first few kilometers, there was only the sound of the engine.
+@music sweet
+@choice
+  - Kamu nggak mabuk perjalanan? || Do you get carsick?
+    yuer.shy: Kamu... nggak mabuk perjalanan Ren? || You... don't get carsick, do you, Ren?
+    loren.laugh: Nggak kok. Kenapa? takut kena ya? || Nope. Why? Scared it'll get on you?
+    yuer.laugh: Sedikit. || A little.
+  - Mau duduk dekat jendela? || Want the window seat?
+    yuer.shy: Mau di dekat jendela aja ga? || Do you want the window seat?
+    loren.happy: Oh, nggak usah, dari sini juga kelihatan. || Oh, no need. I can see from here too.
+loren.neutral: Kamu masih main game? || Do you still play games?
+yuer.happy: Masih, hampir tiap hari, sama si Relio sama Remyne. || I do. Almost every day, with Relio and Remyne.
+loren.tease: Masih suka bilang "bentar, satu game lagi"? || Do you still say "hang on, one more game"?
+yuer.laugh: Maaf ya, Gw orangnya disiplin. || Sorry, I'm a disciplined guy.
+@anim loren sitlaugh
+loren.laugh: Hahaha, dasar. || Hahaha, you're the worst.
+@wait 0.5
+@anim loren sit
+loren.think: Maaf nih kalau mendadak cerita, aku baru putus. || Sorry to bring this up out of nowhere, but I just went through a breakup.
+yuer.surprised: Oh... || Oh...
+loren.neutral: Sama anak sekolah lain sih, pacaran dari kelas 8. Dia sibuk ekskul terus, jarang ngobrol, jadi aku yang mutusin. || He's from another school. We'd been dating since Grade 8. He was always busy with clubs and we barely talked, so I ended it.
+yuer.neutral: Kamu nggak apa-apa? || Are you okay?
+loren.neutral: Nggak apa-apa, capek aja nunggu kabar orang. || I'm fine. I just got tired of waiting to hear from someone.
+(yuer).think: Aku tahu rasanya. Kamu sendiri yang lakuin ke Aku... || I know how that feels. You're the one who did it to me...
+yuer.neutral: Setuju, nunggu itu capek. || Agreed. Waiting is tiring.
+yuer.neutral: Apa lagi kalau udah sampe berharap... || Especially once you've started hoping...
+@wait 0.8
+loren.happy: Kamu sekarang lebih enak diajak ngobrol. || You're easier to talk to now.
+yuer.shy: Emang dulu susah ya? || Was it hard before?
+loren.tease: Dulu kebanyakan ngejelekin diri sendiri. || Back then you put yourself down too much.
+yuer.laugh: Colant juga bilang gitu! || Colant said the same thing!
+@anim loren sitlaugh
+@anim yuer sitlaugh
+@wait 0.6
+# Berdua di bangku bus, dari dekat
+@film 444 452.5 tahan v=.4
+(yuer).happy: Aku berharap macet. Sekali ini saja. || I hoped for a traffic jam. Just this once.
+
+=== taman | Taman bunga || The flower garden
+@scene park none music=park amb=outside via=wipe fx=petals
+@put relio 230 right fit=casual
+@put remyne 256 left fit=casual
+@put yuer 150 right fit=casual
+@put loren 900 right fit=casual
+@put n5 346 left seat y=138 fit=casual
+@put n7 366 left seat y=138 fit=casual
+@put michyia 600 left fit=casual
+@put n2 560 right pace=520:590 fit=casual
+@cam 900 0.1
+@wait 1
+@cam 200 3
+relio.happy: Er? Selamat nggak? || Er? Did you survive?
+yuer.happy: Selamat. || I survived.
+remyne.neutral: Duduk sama siapa tadi? || Who'd you sit with?
+@wait 0.5
+yuer.shy: Sama Loren ternyata. || Turns out it was Loren.
+@emote relio !
+relio.surprised: HAH!? || WHAT!?
+remyne.laugh: Peluangnya kecil banget itu, hoki setahun langsung kepake || The odds of that are tiny. You just used up a year's worth of luck.
+relio.tease: Bukan hoki ini mah, ada maen pasti. || That's not luck. Somebody rigged this.
+relio.surprised: Jujur gw sampe menggigil ini... || Honestly, I'm even shivering...
+remyne.neutral: Itu lu kedinginan, ngaco... || That's because you're cold, you goof...
+relio.neutral: Buahahaha, setuju! || Bwahahaha, agreed!
+@explore max=440 | Jalan-jalan bareng Relio dan Remyne || Walk around with Relio and Remyne
+  spot papan x=305 y=70 | Papan petunjuk || Sign
+    *: "Pancarelasi Iman. Mohon tidak memetik bunga." || "Pancarelasi Iman. Please do not pick the flowers."
+    relio.neutral: Kalau bunganya yang metik kita? || What if the flowers pick us?
+    remyne.neutral: Tambahin palang "Mohon tidak memetik manusia" aja || Just put up a sign: "Please do not pick the humans."
+    relio.laugh: Sial, itu lumayan lucu sih || Damn, that's actually pretty funny.
+  spot pendopo x=165 y=60 | Pendopo || Pavilion
+    *: Beberapa orang duduk diam dan berdoa. Yuervantio ikut menunduk sebentar. || A few people sit quietly in prayer. Yuervantio bows his head for a moment, too.
+  spot bangku at=n5 | Dua siswi || Two students
+    n5: Udaranya enak ya, kayak mendung tapi adem. || The air's nice, huh? Looks cloudy, but it's cool.
+    n7: Emang mendung, kocak. || It IS cloudy, silly.
+  spot bunga x=420 y=90 goal | Arah taman bunga || Toward the flower garden
+    @walk relio 388 &
+    @walk remyne 362
+@cam loren 2.4
+@wait 0.6
+*: Di dekat hamparan bunga, Loren berdiri sendirian. || By the flower beds, Loren was standing alone.
+@cam yuer 2
+@emote yuer ...
+@face relio right
+@wait 0.6
+@film 460 465.6 tahan v=.6
+(yuer).think: Aku nggak bilang apa-apa, tapi rasanya pengen banget ngajak ngobrol. || I didn't say anything, but I really wanted to go talk to her.
+@film tutup
+@emote relio light
+relio.neutral: Re, beli es teh lokal yuk. || Re, let's go get some local iced tea.
+remyne.confused: Lu udh menggigil gitu, stres? || You're already shivering like that. Have you lost it?
+remyne.laugh: Atau jangan-jangan memang gejala sakaratul maut ya? || Or is this one of the signs that you're dying?
+relio.neutral: Beli es teh yang anget. || We'll get the warm iced tea.
+remyne.think: Hmm? Lelucon bagong lagi kah...? || Hmm? Is this another one of your dumb jokes...?
+remyne.surprised: OHHH...!, IYA IYA... || OHHH...! RIGHT, RIGHT...
+remyne.happy: Es teh anget lokal ya? Gw juga pengen deh, lagi viral itu. || The local warm iced tea, right? I want some too. It's going viral.
+relio.tease: Kita lama ya, Er. Antreannya panjang, lu duluan aja... || We'll be a while, Er. The line's long, so you go on ahead...
+(yuer).happy: 1. Es teh lokal anget itu apaan?  2. Bahkan penjual teh ga didaerah sana.  3. Ga ada dagangan teh yang lagi ada antrean. Tapi ini waktu yang tepat buat ngobrol sama Loren... || 1. What even is local warm iced tea?  2. The tea stall isn't even over there.  3. There's no line at any tea stall. But this is the perfect time to talk to Loren...
+@walk remyne 60 &
+@walk relio 90
+@rm remyne relio
+@explore min=380 max=1040 | Temui Loren || Go to Loren
+  spot loren at=loren goal nf | Loren || Loren
+    @anim yuer idle
+@cam 887 0.8
+yuer.shy: Kok sendirian doang? || All by yourself?
+@face loren left
+loren.happy: Eh Yuer, Iya, lagi lihat bunganya. || Oh, Yuer. Yeah, I'm looking at the flowers.
+yuer.neutral: Yang lain ke mana? || Where's everyone else?
+loren.neutral: Pada foto-foto di sana. || Over there, taking pictures.
+loren.confused: Kok kamu ga sama Relio dan Remyne, Er? Tumben? || How come you're not with Relio and Remyne, Er? That's unusual.
+yuer.shy: Mereka... beli es teh lokal "Anget". || They're... buying "warm" local iced tea.
+loren.laugh: Hah? Es anget? || Huh? Warm ice cream?
+yuer.laugh: Normal. || That's normal.
+@wait 0.4
+@fx rain
+@amb rain
+@emote loren !
+@film 476 479.6 tahan v=.5
+loren.surprised: Eh, Gerimis. || Oh, it's drizzling.
+yuer.surprised: Pendoponya jauh lagi. || And the pavilion's far, too.
+loren.happy: Lari? || Run for it?
+yuer.happy: Lari! || Run!
+@film tutup
+
+=== gerimis | Senyuman di teduhnya rintik || Smiles in the shelter of a soft rain
+@scene park none music=rain amb=rain fx=rain via=cut
+@put yuer 1800 left fit=casual
+@put loren 1766 left fit=casual
+# Larinya balik ke pendopo di sebelah kiri
+@run with=loren to=196 puddles=1620,1290,910,640
+  @bark yuer at=0.03 | Awas Ren, nanti kamu kepleset! || Careful, Ren, you'll slip!
+  @bark loren at=0.2 | Awas Er, di depan ada kulit pisang, nanti jatoh! || Careful, Er, there's a banana peel ahead, you'll fall!
+  @bark yuer at=0.4 | Hah, serius lu? Bentar, bentar! || Huh, seriously? Wait, wait!
+  @bark loren at=0.58 | Wkwkw, jangan berenti lari dong, nanti kamu basah kuyup! || Hahaha, don't stop running, you'll get soaked!
+  @bark loren at=0.8 | Itu tadi cuma boongan, Hahaha! || I was just kidding, hahaha!
+@wait 0.3
+@film 496 507.6 tahan v=.8
+yuer.laugh: Nguasem kamu, Ren. || You little menace, Ren.
+@film tutup
+@anim loren laugh
+loren.happy: Hahaha, mukamu tadi kocak banget! || Hahaha, your face just now was hilarious!
+loren.laugh: Malah kek orang bingung nyari kulit pisang doang, Hahaha || You looked like a lost guy searching for a banana peel, hahaha
+@anim yuer laugh
+@wait 0.9
+@anim loren idle
+@anim yuer idle
+@fx -rain
+@amb outside
+@wait 0.6
+loren.neutral: Udah lama nggak ketawa kayak gini. || I haven't laughed like this in a long time.
+yuer.shy: Sama. || Same here.
+@wait 0.6
+*: Setelah itu, mereka mengobrol seperti biasa lagi. Tentang sekolah, tentang game, tentang baju yang hampir basah kuyup itu. || After that, they went back to chatting as usual. About school, about games, about their clothes, which were nearly soaked through.
+(yuer).think: Nggak ada yang berubah status hari itu. Cuma dua orang yang kehujanan. || Nothing became official that day. We were just two people who got caught in the rain.
+
+=== pulang_rekreasi | Akhir dari hari indah || The end of a beautiful day
+@scene park dusk music=sweet amb=outside via=wipe fx=petals
+@put yuer 330 right seat fit=casual y=138
+@put loren 366 left seat fit=casual y=138
+@cam 350
+@wait 0.6
+loren.tease: Gmn, udh ngerasa tercurah belum? || So, do you feel blessed from above yet?
+yuer.tease: Iya nih, nanti aku curahin balik ke kamu biar tobat, wkwkwk. || Sure do. I'll pour some back on you so you'll repent, hahaha.
+loren.laugh: Hahaha, kok aku yang tobat! || Hahaha, why am I the one repenting!
+@anim loren sitlaugh
+@sfx bell
+guru2: Anak-anak, busnya sudah siap! || Everyone, the buses are ready!
+@stand loren 372
+@stand yuer 330
+@anim loren wave
+loren.happy: Yuk masuk ke bus. || Come on, let's get on the bus.
+@anim yuer wave
+yuer.happy: Ayo. || Let's go.
+@walk loren 560
+@anim yuer idle
+@wait 0.6
+*: Setelah hari itu, mereka tidak saling mengirim pesan lagi. || After that day, they didn't message each other again.
+
+=== relio_date | Curahan kisah dan rasa || Pouring out the story
+@scene relio_night none music=goofy amb=night via=iris
+@put relio 90 right seat y=126 fit=casual
+@put yuer 30 right fit=casual
+@walk yuer 170
+@sit yuer 128 left y=126
+@emote relio note
+relio.tease: Eh, lagi ada yang seneng nih. Gmn coy "date"-nya, muahahaha. Seru banget pasti dong ya... || Well, well, somebody's happy. How was the "date", dude, muahahaha. Must've been a blast, huh...
+yuer.shy: Bukan date! || It wasn't a date!
+relio.tease: Er, baju lu basah, bibir lu kering. || Er, your shirt's wet and your lips are dry.
+yuer.laugh: Maksudnya apaan? kocak! || What's that supposed to mean? You're ridiculous!
+relio.laugh: Ya udah, cerita! || Fine, just tell me!
+@wait 0.3
+*: Yuervantio cerita semuanya. Kursi bus, bunga, gerimis, dan kulit pisang. || Yuervantio told him everything. The bus seat, the flowers, the drizzle, and the banana peel.
+relio.neutral: Terus, menurut lu gimana? || So what do you make of it?
+yuer.think: Nggak tahu. Gw seneng, udah gitu aja dulu. || I don't know. I'm happy. Let's leave it at that for now.
+relio.happy: Idihhh, seneng "aja" nih ya? || Ohhh, "just" happy, huh?
+yuer.happy: Halah, Es teh anget khas lokal sana gimana rasanya? || Whatever. So how was their famous warm iced tea?
+relio.happy: Enak, tadi ada yang testimoni sampe kegirangan. || Great. One customer review was absolutely over the moon.
+relio.laugh: Mahal itu, ngutang lu sama gw. || It was expensive, too. You owe me.
+
+%% Bab 7: Cokelat dan Cinta || Chapter 7: Chocolate and Love
+
+=== michyia | Rumor yang berdetak || A rumor with a heartbeat
+@scene class9 warm music=friends amb=class via=blinds fx=dust
+@put yuer 194 right seat behind y=136
+@put relio 430 left
+@put remyne 456 left
+@put michyia 300 left
+@put n3 70 right seat behind y=136
+@card | Kira-kira seminggu setelah rekreasi || About a week after the trip
+@wait 0.3
+@emote michyia !
+@walk michyia 236
+michyia.happy: Yuer, lu kmrn pas rekreasi pergi berduaan sama Loren ya? || Yuer, on the trip, you went off alone with Loren, didn't you?
+yuer.surprised: Hah? Nggak... ya, cuma lari kehujanan. || Huh? No... I mean, we just ran in the rain.
+@film 516 519.8 tahan v=.6
+michyia.tease: Wkwkw, dia bilang ke gw kalau dia suka sama lu tuh. || Hahaha, she told me she likes you.
+@music none
+@emote yuer !
+@wait 1
+yuer.surprised: Hah? Serius lu? || Huh? Are you serious?
+michyia.happy: Serius, ril, demi nama es teh anget! || Serious, for real, I swear on the warm iced tea!
+@music sweet
+@film 519.8 521.6 tahan v=.5
+(yuer).shy: Jantungku ribut sendiri. || My heart was making a racket all by itself.
+@film tutup
+(yuer).sad: Lalu aku ingat tentang centang dua yang nggak dibalas-balas itu. || Then I remembered those two check marks that never got a reply.
+yuer.sad: Tapi kayaknya ngga dulu deh, gw takut kena lagi. Susah kalau harus ngejaga perasaan lagi. || But I don't think so, not for now. I'm scared of getting hurt again. It's hard, having to guard my feelings all over again.
+michyia.neutral: Ya udah, nggak usah buru-buru. Gw cuma nyampein. || All right, no rush. I'm just passing it on.
+@walk michyia 340 &
+@wait 0.8
+(yuer).think: Dia sering main ke 9D buat ketemu Michyia. Dari dulu, sebelum rekreasi juga. || She often came to 9D to see Michyia. She always had, even before the trip.
+(yuer).shy: Bedanya, sekarang tiap dia lewat, aku pura-pura sibuk. || The difference is, now I pretend to be busy whenever she walks by.
+@put loren 496 left
+@walk loren 366
+@cam 300 1
+@anim yuer work
+loren.happy: Chyi! Pinjem catatan dong. || Chyi! Let me borrow your notes.
+michyia.happy: Nih. || Here.
+@emote yuer sweat
+relio.tease: Er, buku lu kebalik. || Er, your book's upside down.
+@anim yuer sit
+yuer.shy: Hah? Oh... Gw emg lagi belajar baca buat nanti pas hari kebalikan. || Huh? Oh... I'm just practicing my reading for Opposite Day.
+
+=== valentine9 | Teruntuk siapa || For whom
+@scene corridor warm music=none amb=hall via=tiles
+@put yuer 180 right
+@put n5 300 left
+@put n1 326 right
+@put denio 420 left
+@put n7 500 right pace=470:540
+@card | Tiga hari kemudian || Three days later
+  - Hari Valentine, kelas 9 || Valentine's Day, Grade 9
+(yuer).neutral: Cokelatnya sudah kubawa dari pagi. Buat Divayne, kayak tahun lalu. || I'd been carrying the chocolate since morning. For Divayne, like last year.
+@explore max=740 | Cari Divayne || Find Divayne
+  spot siswi at=n5 | Siswi || Student
+    yuer: Kamu ngeliat Divayne ga? || Have you seen Divayne?
+    n5.neutral: Kak Divayne? Tadi sih lewat sini, buru-buru. || Divayne? She came through here earlier, in a hurry.
+  spot denio at=denio need | Denio || Denio
+    denio.neutral: Divayne? Udah pulang. Jalan sama Budstopan. || Divayne? She left already. On a date with Budstopan.
+    yuer.neutral: Oh. Iya juga ya. || Oh. Yeah, that's true.
+    denio.think: Udah, buat gw aja. || Just give it to me, then.
+    yuer.think: Nggak ah, gay lu ya? || Nah. Why, do you have a crush on me?
+    denio.sad: Dicoba aja. || Worth a try.
+    yuer.sad: Kok lu sedih kek habis ditolak cewe sih? Merinding gw... || Why do you look like a girl just turned you down? You're giving me chills...
+    denio.laugh: Bercanda ah! || I'm kidding!
+  spot ujung x=664 y=70 goal | Ujung koridor || End of the corridor
+    @anim yuer idle
+(yuer).think: Terus ini buat siapa ya enaknya? Cuma satu dan wajib buat cewe sih. || So who should I give this to? There's only one, and it has to go to a girl.
+@wait 0.8
+@put loren 520 right
+@walk loren 630
+@face yuer left
+loren.shy: Yuer. || Yuer.
+@emote yuer !
+yuer.surprised: Ren? || Ren?
+@rm n5 n1 denio n7
+@cam 648 0.8
+@zoom 1.4 1.4
+@wait 0.6
+loren.shy: Aku nyariin kamu dari tadi. || I've been looking for you.
+@anim loren give
+@music sweet
+@wait 0.6
+loren.shy: Ini buat kamu, aku suka sama kamu, Yuer, Lagi. || This is for you. I like you, Yuer. Again.
+@wait 1
+(yuer).surprised: Dua tahun. || Two years.
+(yuer).think: Dua tahun aku bilang ke diri sendiri kalau ini cuma karakter yang terbuang di dunia. || For two years I told myself this was just a character the world had thrown away.
+(yuer).neutral: Apakah aku sebenernya seorang karakter utama yang dikasih cobaan ? || Am I actually a main character who's being put to the test?
+(yuer).sad: Mungkin memang ini saatnya kesempatan kedua ya? || Maybe this really is the time for a second chance?
+@choice
+  - Aku juga masih, Ren || I still do too, Ren
+    yuer.shy: Aku juga, Ren. Masih dari dulu. || Me too, Ren. I always have.
+  - (berikan cokelatnya) || (hand her the chocolate)
+    @anim yuer give
+    yuer.shy: Kebetulan... aku juga bawa coklat buat kamu. || As it happens... I brought chocolate for you, too.
+@anim yuer give
+loren.surprised: Ini... buat aku? || Is this... for me?
+(yuer).tease: Harusnya sih bukan, tapi sekarang iya. || It wasn't supposed to be, but now it is.
+yuer.happy: Buat kamu. || It's for you.
+@film 528 536 v=.5
+@anim loren idle
+@anim yuer idle
+@emote loren heart
+@wait 0.8
+@zoom 1 1.2
+
+=== tiga_hari | Tiga hari yang sama || The same three days
+@scene room_night warm music=sweet amb=night via=iris
+@put yuer 88 right seat fit=casual y=124
+@anim yuer sitphone
+@chat open loren time=20:11 | online || online
+@chat in | sayangg udah makan belum || babe have you eaten yet
+@chat out | Udah dong, kamu? || I have. You?
+@chat in | Udah dongg, aku masak telur lagi || Yesss, I made eggs again
+@chat out | Gosong ye? || Burnt?
+@chat in | Matang sempurna 😌 || Cooked to perfection 😌
+@chat out | Wkwkwk, masih inget aja || Hahaha, you still remember
+@chat day time=06:05 bg=room_day tint=morning | Hari kedua || Day two
+@chat in | udh bangun kah?? || are you up yet??
+@chat out | Udah, nungguin kamu chat nih || Yep, I've been waiting for your text
+@chat in | Sekarang aja aku bisa ngebayangin muka kamu yang baru bangun tidur itu, wkwkwkw || I can picture your just-woke-up face right now, hahahaha
+@chat day time=21:30 bg=room_night tint=warm via=wipe | Hari ketiga || Day three
+@chat in | Besok ujian yaa. Semangat belajarnya sayang || Exam tomorrow. Study hard babe
+@chat out | Aku cuma bisa mikirin kamu doang sih ini || All I can think about is you, though
+@chat out | Kamu juga jangan belajar sampe bergadang ya! || And don't you stay up too late studying!
+@chat in | Sejak kapan aku belajar Er, aku juga cuma mikirin kamu doang ini, makanya aku chat kamu :) || Since when do I study, Er? All I can think about is you too, that's why I'm texting you :)
+@chat in | Udah yaa, selamat malam || Okayy, good night
+@chat close
+@anim yuer sitlaugh
+@wait 0.6
+(yuer).happy: Kayak kelas 7 dulu. Cuma kali ini, aku nggak kaku lagi. || It's like Grade 7 again. Only this time, I'm not stiff anymore.
+(yuer).shy: Tiga hari paling ringan selama SMP. || The three lightest days of junior high.
+
+%% Bab 8: Akhir Tanpa Kata || Chapter 8: An End Without Words
+
+=== ujian | Pagi yang terakhir || The last morning
+@scene room_day morning music=none amb=room via=fade fx=dust
+@put yuer 150 right fit=smp
+@wait 0.5
+@explore | Kirim pesan, lalu berangkat || Send a message, then head out
+  spot meja x=236 y=70 | Meja belajar || Desk
+    *: Catatan terakhir. Semuanya sudah hafal. Harusnya. || The last of the notes. All memorized. Supposedly.
+  spot hp x=196 y=80 need | Kirim pesan ke Loren || Message Loren
+    @anim yuer phone
+    @chat open loren time=05:52 | terakhir dilihat 23.47 || last seen 11:47 PM
+    @chat out | Yang semangat ya manis... || Good luck today, sweetie...
+    @wait 1.6
+    @chat close
+    @anim yuer idle
+    (yuer).neutral: Mungkin masih tidur. || Maybe she's still asleep.
+  spot pintu x=356 y=70 goal | Berangkat || Leave
+    @sfx door
+
+=== ruang_ujian | Ruangan yang sama || The same room
+@scene class9 none music=none amb=class via=wipe
+@put loren 256 right seat behind y=136
+@anim loren sitphone
+@put noris 70 right seat behind y=136
+@put n3 132 right seat behind y=136
+@put guru2 450 left
+@put yuer 480 left
+@put n7 400 left
+@cam 400
+@wait 0.4
+(yuer).neutral: Ruang ujiannya diacak. Relio di ruangan lain. || Exam seating was shuffled. Relio's in another room.
+(yuer).happy: Tapi Loren di sini. || But Loren's here.
+@explore min=180 | Cari tempat duduk || Find your seat
+  spot loren at=loren goal nf | Loren || Loren
+    @anim yuer idle
+@cam 270 0.8
+yuer.happy: Pagi, Ren. || Morning, Ren.
+@wait 1.8
+*: Loren tersenyum. Ke arah ponselnya. || Loren smiled. At her phone.
+@wait 0.8
+yuer.confused: ... || ...
+(yuer).confused: Mungkin jangan diganggu dulu kali ya? || Maybe I shouldn't bother her right now?
+@walk yuer 226
+@sit yuer 194 right y=136 behind
+@sfx bell
+@anim loren work
+@anim yuer work
+@anim noris work
+@anim n3 work
+@game quiz free | Ujian || Exam
+  ? Simpangan baku digunakan untuk mengukur... || Standard deviation is used to measure...
+    - Nilai tengah data || The middle value of the data
+    - Penyebaran data || The spread of the data
+    - Jumlah data || The number of data points
+  ? Pesan terkirim pukul 05.52. Sekarang pukul 08.10. Berapa lama chat tersebut belum dibalas? || A message was sent at 5:52. It is now 8:10. How long has the chat gone unanswered?
+    - 2 jam 18 menit || 2 hours 18 minutes
+      (yuer).confused: Eh, kok gw malah mikirin gituan? || Wait, why am I thinking about that?
+      (yuer).neutral: Beneran gw itungin pula... || And I actually did the math...
+      yuer.angry: Ayoo fokus lagi, Gw pasti bisa!!! || Come on, focus. I can do this!!!
+    - Mungkin dia sibuk || Maybe she's busy
+      (yuer).confused: Eh, kok gw malah mikirin gituan? Fokus dulu deh. || Wait, why am I thinking about that? Focus first.
+@wait 0.4
+
+=== istirahat | Kisah yang terulang || A story repeating itself
+@scene class9 none music=none amb=class via=cut
+@put yuer 194 right seat behind y=136
+@put loren 256 right seat behind y=136
+@put noris 70 right seat behind y=136
+@put n7 400 left
+@put n1 426 left
+@cam 225
+@sfx bell
+@wait 0.8
+*: Bel istirahat. || The break bell.
+@stand loren 262
+@anim loren idle
+@wait 0.4
+(yuer).happy: Dia bawa makanan. || She's got food with her.
+@walk loren 100
+@face loren left
+@wait 0.3
+@cam 110 1.4
+@anim loren give
+@wait 0.9
+noris.happy: Thanks ya, sayang. || Thanks, babe.
+@wait 1.4
+@cam 194 1.6
+@zoom 1.6 2
+@anim yuer sitsad
+@wait 1.6
+# Satu ruangan, dua sisi
+@film 562 572 tahan v=.5
+(yuer).surprised: ... || ...
+(yuer).sad: Kemarin masih ngobrol panjang. || Just yesterday we talked for so long.
+(yuer).sad: Hari ini dia sudah pacaran sama orang lain. || Today she's already with someone else.
+@film tutup
+@wait 1
+@music heavy
+(yuer).sad: Nggak ada kata putus dan nggak ada penjelasan. Memang nggak perlu juga sih. Aku sudah pernah lihat bagian ini... || No breakup, no explanation. Not that I needed one. I've seen this part before...
+@wait 0.6
+(yuer).neutral: Cowok itu... aku bahkan nggak kenal. Aku juga nggak bisa marah sama dia. || That guy... I don't even know him. I can't be angry at him, either.
+(yuer).sad: Cuma... || It's just...
+(yuer).neutral: kok bisa dua kali? || how could it happen twice?
+(yuer).neutral: Bahkan ini lebih parah rasanya || This one even feels worse.
+@wait 1.4
+
+=== lorong_sepi | Sepi di tengah ramai || Alone in the Crowd
+@scene corridor sad music=heavy amb=hall via=fade
+@put yuer 90 right
+@put n1 210 left pace=180:250
+@put n6 330 right
+@put n7 356 left
+@put n2 560 left pace=520:610
+@put n5 640 left
+@wait 0.6
+@explore pelan min=60 max=740 | Pulang || Go home
+  spot siswi at=n6 nf | Dua siswi || Two students
+    n6: Habis ini kantin, yuk! || Canteen after this!
+    n7: Yuk! Aku yang traktir deh. || Sure! My treat.
+    (yuer).neutral: Orang lain harinya biasa aja. || For everyone else, it's just another day.
+  spot tengah x=430 auto
+    (yuer).sad: Lorongnya sama, ramenya juga sama. || Same hallway, same noise.
+    (yuer).neutral: Cuma kaki gw yang rasanya berat. || Only my legs feel heavy.
+  spot mading x=522 y=26 | Mading || Notice board
+    *: Jadwal ujian besok. Yuervantio membacanya dua kali, dan tidak ada yang masuk. || Tomorrow's exam schedule. Yuervantio reads it twice, and none of it sinks in.
+  spot ujung x=704 auto goal | Pintu keluar || Exit
+    (yuer).sad: Gw butuh ke rumah Relio. || I need to go to Relio's.
+
+=== relio_nangis | Sampai selesai || Until it was over
+@scene street_dusk gray music=heavy amb=outside via=fade
+@put yuer 60 right
+@explore min=40 max=300 | Ke rumah Relio || Go to Relio's house
+  spot pintu x=286 y=76 goal | Rumah Relio || Relio's house
+    @sfx door
+@scene relio_dusk gray music=none amb=room via=fade
+@put relio 90 right seat y=126
+@anim relio sitphone
+@put yuer 30 right
+@wait 0.4
+relio.neutral: Eh, Er. Gmn ujian l... || Hey, Er. How was the ex...
+@emote relio ...
+@anim relio sit
+relio.neutral: Duduk. || Sit down.
+@walk yuer 170
+@sit yuer 128 left y=126
+@anim yuer sitsad
+@wait 1.2
+yuer.force: Gw mau cerita, tapi jangan diketawain dulu. || I want to tell you something, but don't laugh yet.
+relio.neutral: Iya. || Okay.
+@wait 0.6
+@music comfort
+yuer.sad: Loren udah sama orang lain, El. || Loren's with someone else, El.
+yuer.sad: Semalem dia masih manggil gw sayang. Tadi pagi gw nyapa, dia nggak nengok. || Last night she was still calling me babe. This morning I said hi, and she didn't even look up.
+yuer.sad: Terus dia bawain makanan buat cowoknya, di depan gw. || Then she brought food for her boyfriend, right in front of me.
+@wait 0.6
+yuer.force: Lucu kan? Gw sampe... || Funny, right? I even...
+@wait 0.8
+@anim yuer cry
+@film 596 603.6 tahan v=.5
+yuer.cry: Gw sampe nggak tahu gw salah dimana. || I don't even know what I did wrong.
+@wait 1.8
+*: Relio tidak memotong, tidak sekali pun. || Relio didn't interrupt, not even once.
+@wait 1.4
+yuer.cry: Gw tahu bakal gini. Gw udah bilang takut kena lagi, terus gw tetep iya. || I knew it'd end up like this. I said I was scared of getting hurt again, and then I still said yes.
+@wait 1.6
+relio.neutral: Udah? || Done?
+@anim yuer sitsad
+yuer.sad: Udah... || I'm done...
+relio.neutral: Boleh ngomong sekarang? || Can I talk now?
+yuer.sad: Dari tadi sih sebenernya. || I've been done for a while, actually.
+@wait 0.6
+relio.sad: Gw nggak punya kata-kata bagus, Er. || I don't have any good words for you, Er.
+@film 604 605.5 tahan v=.5
+relio.tease: Tapi ingus lu udah nyampe dagu. || But your snot's reached your chin.
+@emote yuer !
+@wait 0.6
+@film 605.5 606.7 tahan v=.5
+yuer.surprised: ... || ...
+@anim yuer sitlaugh
+@film 606.7 611.6 tahan v=.7
+yuer.laugh: Pfft... Apaan sih. || Pfft... What are you even saying?
+relio.laugh: tolong kondisikan air suci lu itu dawg || Please get that holy water of yours under control, dawg
+yuer.laugh: Udah, ah! Itu air mata gw, bukan ingus, KOCAK! || Okay, stop! Those are tears, not snot, you CLOWN!
+@film tutup
+@anim relio sitlaugh
+@wait 0.8
+relio.happy: Nah... || There we go...
+relio.neutral: Lu boleh nangis di sini kapan aja, gratis. Tapi tisunya bawa sendiri ye. || You can cry here anytime, for free. But bring your own tissues.
+yuer.happy: Makasih bre. || Thanks, bro.
+relio.neutral: Main, nggak? || Wanna play?
+yuer.force: Main. || Let's play.
+@game mabar with=relio t=26
+  @main lag relio at=8.3 sampai=11.6
+  @main bot relio at=11.7 sampai=17.4
+  @main belakang relio at=17.5
+  @bark relio at=3 | Hari ini gw nggak bakal bilang lag. || I won't say "lag" today.
+  @bark relio at=9 | Maaf tapi keknya memang lagi lag. || Sorry, but I think it really is lagging.
+  @bark yuer at=12 | Belajar main yang bener, berasa main sama bot nih, ahahah || Learn to play properly. It's like teaming up with a bot, hahaha
+  @bark relio at=18 | Di belakang lu ada gw, Er. Aman aje. || I'm right behind you, Er. You're safe.
+@anim yuer sit
+@wait 0.5
+(yuer).think: Sedihnya nggak hilang. Tapi malam itu, sedihnya langsung ditambal. || The sadness didn't go away. But that night, it got patched up right away.
+
+=== remyne_tahu | Perhatian singkat || A brief concern
+@scene corridor none music=friends amb=hall via=blinds
+@put yuer 560 right
+@put remyne 610 left
+@put n5 300 right pace=260:360
+@wait 0.4
+remyne.neutral: Kamu kok diem dari tadi? || Why've you been so quiet?
+yuer.force: Gw putus, dia udh punya cowo baru. || We broke up. She's already got a new boyfriend.
+@emote remyne !
+remyne.surprised: Hah? Bukannya baru beberapa hari? || What? Wasn't it only a few days?
+yuer.force: Iya, rekor. || Yeah, a record.
+remyne.sad: Kasian lu, Yuer. || Poor you, Yuer.
+yuer.force: Santai, Gw mah "aman" aja. || Relax, I'm "fine".
+remyne.think: Katanya kalau bilang "aman" dua kali, biasanya ada apa-apa. || They say when someone says "fine" twice, something's usually wrong.
+yuer.neutral: Gw kan baru bilang sekali. || I've only said it once.
+remyne.happy: Gw memang lagi nunggu yang kedua. || I'm just waiting for the second one.
+@wait 0.4
+yuer.laugh: Hahaha, suka-suka lu lah || Hahaha, suit yourself.
+@wait 0.3
+yuer.neutral: Gmn lu sama Yuan? Bahagia dong? || How about you and Yuan? Happy, right?
+remyne.neutral: Udah ngga lagi, soalnya gw udah ga ngerasa hal yang sama kayak dulu. || Not anymore. I just don't feel the same way I used to.
+@emote yuer !
+yuer.surprised: Lah, kok gitu? || Huh, how come?
+remyne.force: Gapapa, gw lebih milih simpan lagi di dalam hati gw. || It's fine. I'd rather keep it in my heart again.
+yuer.tease: Nice try, bro. || Nice try, bro.
+remyne.laugh: Wkwkwk, apaan sih, lu juga jir! || Hahaha, what the heck, same goes for you, man!
+@anim yuer laugh
+@anim remyne laugh
+@wait 0.6
+@anim yuer idle
+@anim remyne idle
+remyne.happy: Nanti sore ke rumah Relio ga? || Going to Relio's this afternoon?
+yuer.happy: Gas! || Let's go!
+(yuer).think: Aku belum jujur waktu itu, bahkan ke diri sendiri. || I wasn't being honest back then, not even with myself.
+
+=== rutinitas | Kembali seperti semula || Back to how it was
+@scene relio_dusk none music=goofy amb=room via=tiles
+@put relio 90 right seat y=126
+@put yuer 122 right seat y=126
+@put remyne 154 left seat y=126
+@anim relio sitphone
+@anim yuer sitlaugh
+@anim remyne sitphone
+@wait 0.4
+relio.neutral: Re, menurut biologi, kenapa gw ganteng? || Re, according to biology, why am I handsome?
+remyne.neutral: Mutasi sih. || That's a mutation.
+yuer.laugh: HAHAHA! || HAHAHA!
+relio.happy: Berarti gw memang keturunan Robert Pattinson. || So I really am a descendant of Robert Pattinson.
+@wait 0.6
+@scene class9 warm music=online amb=class via=tiles fx=dust
+@put yuer 194 right seat behind y=136
+@put relio 256 right seat behind y=136
+@put michyia 400 right
+@put loren 426 left
+@cam 300
+@anim loren laugh
+@wait 0.8
+*: Loren masih sering datang ke 9D, menemui Michyia. || Loren still came by 9D often, to see Michyia.
+(yuer).think: Aku nggak mengejar, nggak nyapa juga. || I didn't chase her, and I didn't say hi, either.
+(yuer).sad: Tapi aku selalu tahu kalau dia datang. || But I always knew when she was there.
+@emote relio ...
+relio.neutral: Er. || Er.
+yuer.neutral: Hm. || Hm.
+relio.tease: Lu belajar baca buku kebalik lagi? || Practicing reading upside down again?
+yuer.laugh: Sial... || Damn...
+@wait 0.5
+
+%% Epilog: Untukmu dan Bagiku || Epilogue: For You and For Me
+
+=== perpisahan | Photo Booth || Photo Booth
+@cover curtain
+@music none
+@card d=3 | Hari perpisahan || Farewell day
+  - SMP Starydack || SMP Starydack
+@scene farewell none music=farewell amb=crowd via=curtain fx=confetti
+@put yuer 60 right fit=formal
+@put relio 380 left fit=formal
+@put remyne 406 left fit=formal
+@put loren 530 right fit=formal
+@put divayne 504 right fit=formal
+@put michyia 556 left fit=formal
+@put varelia 582 left fit=formal
+@put jozia 478 right fit=formal
+@put denio 300 right fit=formal
+@put thioson 326 left fit=formal
+@put yuli 680 left fit=formal
+@put gracyna 706 left fit=formal
+@put olivica 654 right fit=formal
+@put colant 158 right fit=formal
+@put budstopan 184 left fit=formal
+@put guru1 100 right fit=casual
+@put n1 750 left pace=720:780 fit=formal
+@cam 250 0.1
+@wait 1.2
+(yuer).neutral: Tiga tahun, satu tahunnya lewat layar. || Three years, and one of them went by through a screen.
+(yuer).neutral: Tiga tahun belajar, tiga tahun juga menyukai seseorang. || Three years of studying, and three years of liking someone, too.
+@explore max=440 | Keliling, lalu temui Relio dan Remyne || Look around, then find Relio and Remyne
+  spot guru at=guru1 | Pak Guru || Teacher
+    guru1: Eh nak Yuervantio dan nak Relio, contoh konduksi kalian dulu masih Bapak ceritakan ke adik kelas. || Ah, Yuervantio and Relio. I still tell the younger students about your conduction example.
+    yuer.happy: Yang merebus air pak? || The one about boiling water, sir?
+    guru1.neutral: Yang satu lagi || The other one.
+    relio.think: Yang satu lagi? Berarti yang kursi itu? || The other one? You mean the chair?
+    yuer.surprised: Waduh? || Oh no...
+  spot colant at=colant | Colant dan Budstopan || Colant and Budstopan
+    colant.happy: Temen gw ini! Sini, salaman dulu. || There's my friend! Come here, shake hands first.
+    colant.laugh: Dulu jadi teladan komandan PBB ini, masih inget banget gw. || He used to be our model drill commander. I still remember it clearly.
+    yuer.happy: Hahaha, makasih ya Lant, buat kelas 7. || Hahaha, thanks, Lant. For Grade 7.
+    colant.happy: Amannn, kipas angin lu gimana kabarnya? || Anytime. So how's your fan doing?
+    yuer.laugh: Pensiun. || Retired.
+    budstopan.happy: Sukses terus ya, Er. || Wishing you all the best, Er.
+  spot denio at=denio | Denio dan Thioson || Denio and Thioson
+    denio.force: Gw nggak nangis, ini confetti nyelip di mata. || I'm not crying, there's confetti in my eye.
+    thioson.laugh: Dua-duanya? || In both of them?
+    denio.laugh: Ornamen confetti nya ga cuma satu Thio! || It's way more than one piece of confetti, Thio!
+  spot panggung x=248 y=40 | Panggung || Stage
+    *: "PERPISAHAN KELAS 9." Huruf terakhirnya ditempel agak miring. Tidak ada yang tega membetulkan. || "GRADE 9 FAREWELL." The last letter was stuck on a little crooked. Nobody had the heart to fix it.
+  spot relio at=relio goal | Relio dan Remyne || Relio and Remyne
+    relio.happy: Er! Sini Er. || Er! Over here, Er.
+    remyne.neutral: Booth-nya lagi rame. || The booth's packed right now.
+@cam 530 1.8
+@anim loren cheer
+@anim divayne laugh
+@anim michyia wave
+@anim varelia laugh
+@anim jozia cheer
+@sfx shutter
+@wait 1.4
+*: Di photo booth, Loren berfoto dengan teman-teman perempuannya. Berlima, dan berisik. || At the photo booth, Loren was taking pictures with her girlfriends. Five of them, and loud.
+@cam yuer 1.4
+(yuer).neutral: Senyumnya masih sama. || Her smile was still the same.
+@wait 0.4
+@cam divayne 1.2
+@anim divayne cross
+@face divayne left
+@emote divayne ...
+@look divayne sarcasm d=2.6
+*: Divayne sadar Yuervantio lagi ngeliatin. Alisnya naik sebelah, seolah mengejek: "Mau foto bareng sama Loren juga ya?" || Divayne noticed Yuervantio staring. One of her eyebrows went up, as if teasing: "You want a photo with Loren too, huh?"
+@cam yuer 1.2
+@anim yuer cross
+@film 622.8 627.6 tahan v=.6
+yuer.pout: ... || ...
+*: Yuervantio cemberut. || Yuervantio pouted.
+@film tutup
+@wait 0.4
+@face relio yuer
+relio.happy: Er! Foto yuk bertiga. || Er! Let's take a photo, the three of us.
+remyne.happy: Booth-nya udah kosong, tuh. || Look, the booth's free now.
+@anim yuer idle
+yuer.neutral: Ayok. || Let's go.
+
+=== foto_bertiga | Tiga dan Satu || Three and one
+@scene farewell none music=farewell amb=crowd via=curtain
+@put relio 504 right fit=formal
+@put yuer 530 right fit=formal
+@put remyne 556 left fit=formal
+@put jozia 660 left fit=formal
+@put varelia 686 left fit=formal
+@cam 530
+@wait 0.3
+relio.neutral: Gaya bebas, yang penting gw paling ganteng. || Any pose, as long as I'm the best-looking.
+remyne.neutral: Mukjizat kalau beneran. || It'd be a miracle if that happened.
+yuer.laugh: Hahaha! Udah, siap-siap! || Hahaha! Okay, get ready!
+@game booth with=relio,yuer,remyne
+@film 628 639.6 tahan
+  @sfx shutter at=628.6
+  @sfx shutter at=632.6
+  @sfx shutter at=636.6
+remyne.happy: Yang ketiga merem semua loh. || We all have our eyes closed in the third one.
+relio.laugh: Keajaiban tuh, soalnya gw lagi ganteng-gantengnya. || That's a wonder. I was at my most handsome, too.
+@film tutup
+(yuer).happy: Foto itu kusimpan. || I kept that photo.
+
+=== foto_loren | Rela asalkan untuknya || Letting go, for her sake
+@scene farewell warm music=none amb=crowd via=shutter
+@put yuer 420 left fit=formal
+@put relio 392 right fit=formal
+@put remyne 366 right fit=formal
+@put loren 520 right fit=formal
+@put noris 546 left fit=formal
+@put divayne 620 left fit=formal
+@put michyia 646 left fit=formal
+@put varelia 672 left fit=formal
+@cam 410
+@wait 0.6
+relio.happy: Re, coba lihat fotonya lagi. || Re, let me see the photo again.
+@sfx shutter
+@wait 0.5
+@face yuer right
+@emote yuer ...
+@cam 533 2.2
+@anim loren cheer
+@anim noris idle
+@wait 1
+*: Kali ini, di photo booth cuma ada dua orang. || This time, there were only two people in the booth.
+@music farewell
+@wait 1.2
+@cam yuer 1.6
+@zoom 1.6 2
+(yuer).sad: Dia kelihatan bahagia. || She looks happy.
+@wait 0.8
+(yuer).sad: Sakitnya masih ada, nggak bisa bohong. || It still hurts. I can't lie about it.
+(yuer).think: Tapi kalau dia bisa senyum selebar itu... mungkin memang ini yang terbaik buat dia. || But if she can smile that wide... maybe this really is what's best for her.
+# Dua sisi: senyum yang lepas, dan senyum yang dipaksakan
+@film 649 661 tahan v=.5
+yuer.force: ... || ...
+*: Yuervantio memaksakan senyum. || Yuervantio forced a smile.
+@film tutup
+@wait 0.8
+@zoom 1 1.6
+@cam 408 1.2
+@emote relio ...
+@walk relio 396
+@face relio yuer
+@film 662 664.5 tahan v=.6
+relio.tease: Cie, liatin Loren mulu, wkwkwkw. Gamon 3 tahun, dikhianatin 2x pula. || Ooh, can't stop staring at Loren, hahaha. Three years not over her, and betrayed twice on top of it.
+relio.neutral: Kalau kata gw mah, liat jurang masih aja lompat. || If you ask me, you see a cliff and you still jump.
+@face yuer left
+@film 664.5 671.6 tahan v=.7
+yuer.laugh: Jurangnya ngegoda gw. || The cliff was tempting me.
+@film tutup
+@wait 0.5
+relio.happy: Er, udh selesai kisah cinta lu. Mending lu ke rumah gw, nongki-nongki. Remyne juga ikut tuh. || Er, your love story there is over. Come to my place and hang out instead. Remyne's coming too.
+remyne.happy: Gw sudah bawa camilan nih. || I've already brought the snacks.
+relio.happy: Gas lah yok! || Come on, let's go!
+@choice
+  - Gas || Let's go
+    yuer.happy: Gas. || Let's go.
+  - Bentar... oke, ayo || Wait... okay, let's go
+    yuer.force: Bentar. || Wait a second.
+    @wait 0.8
+    yuer.happy: ...Oke. Ayo. || ...Okay. Let's go.
+@walk relio 330 &
+@walk remyne 300 &
+@walk yuer 356
+
+=== gerbang_akhir | Kunjungan dan Perpisahan || A Visit and a Farewell
+@scene gate warm music=none amb=outside via=wipe fx=petals
+@put yuer 300 right fit=formal
+@put relio 272 right fit=formal
+@put remyne 246 right fit=formal
+@put n5 180 right fit=formal
+@put n6 206 left fit=formal
+@follow relio,remyne
+@film siap 711 746
+@music ending
+@wait 0.8
+relio.neutral: Yang terakhir nyampe, traktir es. || Last one there buys ice cream.
+remyne.neutral: Es yang anget mau? || Want the warm kind?
+yuer.laugh: Hahaha, ingetin sekali lagi, es nya gw lempar ke kepala lu! || Hahaha, remind me one more time and that ice cream's going at your head!
+@explore min=240 | Pulang bareng Relio dan Remyne || Leave with Relio and Remyne
+  spot belakang x=258 y=56 | Lihat sekolah sekali lagi || Look back at the school once more
+    @face yuer left
+    @wait 0.8
+    (yuer).neutral: Gerbangnya ternyata nggak sebesar yang kuingat. || The gate isn't as big as I remember after all.
+    relio.neutral: Er, ayo! || Er, come on!
+  spot jalan x=340 auto | Jalan || Road
+    @walk yuer 400 &
+    relio.neutral: Er, kalau gw jadi ikan, lu kenal gw nggak? || Er, if I turned into a fish, would you recognize me?
+    remyne.neutral: Kenal, cari aja ikan yang ga bisa ngapa-ngapain. || Yeah, I'd just look for the fish that can't do anything.
+    yuer.happy: Setuju! || Agreed!
+    relio.neutral: Lu ga diajak Re..., Lu juga Er, ngikut-ngikut... || Nobody asked you, Re... And you too, Er, always tagging along...
+    yuer.laugh: HAHAHA! || HAHAHA!
+  spot ujung x=420 auto goal | Terus jalan || Keep walking
+    @cine on
+@cine on
+@walk yuer 1010 &
+@walk relio 982 &
+@walk remyne 954 &
+@zoom 0.668 3.2 &
+@cam 522 3.2 &
+@wait 3.3
+# Adegannya menjauh, dan ternyata selembar foto di atas meja
+@film 711 746 tahan v=.8 gerbang=yuer
+  @sfx paper at=720
+  @sfx paper at=724
+  @sfx paper at=728
+  @sfx paper at=732
+@wait 1
+@ending

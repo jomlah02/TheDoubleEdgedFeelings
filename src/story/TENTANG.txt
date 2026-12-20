@@ -1,0 +1,41 @@
+# Isi menu "Tentang". Format tiap baris: Indonesia || Inggris. Baris berawalan # diabaikan.
+# Awali dengan "== " untuk judul, "= " untuk subjudul, "- " untuk butir. Selain itu jadi paragraf.
+== TENTANG THE DOUBLE-EDGED FEELINGS || == ABOUT THE DOUBLE-EDGED FEELINGS
+The Double-Edged Feelings (TDEF) adalah game 2D yang terinspirasi dari kisah "umum" tentang persahabatan, kenangan, dan berbagai perasaan rumit yang muncul seiring bertumbuh dewasa. || The Double-Edged Feelings (TDEF) is a 2D game inspired by a "common" story about friendship, memories, and all the complicated feelings that come with growing up.
+Game ini menceritakan kehidupan Yuervantio Garzarret, seorang siswa SMP yang menjalani hari-hari biasa di masa remajanya. Mulai dari kisah persahabatannya yang tidak terduga, percakapan ga bener, cinta-cintaan, galau gajelas, hingga kenangan sekolah yang bisa saja terlupakan. Setiap pengalaman menjadi bagian dari perjalanan untuk memahami diri sendiri dan lingkungan sekitarnya. || The game follows Yuervantio Garzarret, a junior high student living the ordinary days of his teens: unexpected friendships, nonsense conversations, crushes, moping over who knows what, and school memories that could easily have been forgotten. Each experience is part of a journey to understand himself and the world around him.
+Tidak semua perasaan berakhir bahagia, dan tidak semua kenangan mudah dilupakan. Kadang, orang-orang yang membantu kita melewati masa sulit bukanlah orang yang kita harapkan, melainkan orang-orang yang tetap berada di sisi kita. || Not every feeling ends happily, and not every memory is easy to forget. Sometimes the people who get us through hard times aren't the ones we hoped for, but the ones who stayed by our side.
+Karena perasaan memiliki dua sisi. Ia memang lahir untuk melindungi kita, tetapi tidak selalu berhasil. || Because feelings have two sides. They are born to protect us, but they don't always succeed.
+== FITUR GAME || == GAME FEATURES
+- Pengalaman Cerita: Ikuti alur cerita yang terinspirasi dari kenangan ini. || - Story Experience: Follow a story inspired by these memories.
+- Eksplorasi: Jelajahi lingkungan, temui karakter, dan temukan detail-detail kecil di dalamnya. || - Exploration: Wander around, meet the characters, and find the little details.
+- Interaksi Bermakna: Nikmati obrolan, aktivitas, dan momen-momen yang membekas. || - Meaningful Interactions: Enjoy conversations, activities, and moments that stay with you.
+- Visual Pixel Art: Nikmati visual ala Yehezkiel yang telah diperbaiki. || - Pixel Art Visuals: Enjoy Yehezkiel-style visuals, touched up.
+- Dua Bahasa: Bisa dimainkan dalam Bahasa Indonesia dan Bahasa Inggris. || - Two Languages: Playable in Indonesian and English.
+== INFORMASI GAME || == GAME INFORMATION
+Genre: Naratif, Eksplorasi, Slice of Life || Genre: Narrative, Exploration, Slice of Life
+Platform: Web Browser || Platform: Web Browser
+Bahasa: Indonesia / Inggris || Languages: Indonesian / English
+Estimasi Waktu Bermain: 30 Menit – 1 Jam || Estimated Playtime: 30 Minutes – 1 Hour
+== INFORMASI PENGEMBANGAN || == DEVELOPMENT INFORMATION
+Pengembang Utama: Yehezkiel || Lead Developer: Yehezkiel
+Alat Bantu: AI || Supporting Tool: AI
+== LAGU || == SONG
+Judul: "The Song of Feelings to Requiem" || Title: "The Song of Feelings to Requiem"
+Pencipta Lagu: Yehezkiel G. || Songwriter: Yehezkiel G.
+Lagu ini berawal dari pengembang yang kembali bernostalgia dan mau mengenangnya dengan lagu ceria yang ironi. Nada dan iramanya berasal dari suara yang pertama kali dibuat secara mandiri oleh pengembang melalui barang seadanya, lalu diaudiokan ulang ke suara alat musik dengan bantuan AI. || This song began with the developer looking back with nostalgia, wanting to remember it all through a cheerful song with a touch of irony. Its notes and rhythm come from sounds the developer first made on their own with whatever was at hand, later re-voiced with instrument sounds with the help of AI.
+== PEMBAGIAN TUGAS || == WHO DID WHAT
+= Yehezkiel — Konsep, Narasi, Musik, dan Arahan Kreatif || = Yehezkiel — Concept, Narrative, Music, and Creative Direction
+- Pemilik ide dan konsep utama game. || - Owner of the game's core idea and concept.
+- Menyusun keseluruhan narasi dan jalan cerita. || - Shaped the entire narrative and storyline.
+- Membuat seluruh teks dialog dan bentuk percakapan chat dalam game. || - Created all dialogue text and the form of the in-game chats.
+- Menentukan bentuk dan mekanisme interaksi pemain. || - Decided the form and mechanics of player interaction.
+- Menentukan logika dasar permainan. || - Defined the basic game logic.
+- Merancang karakteristik setiap karakter secara terperinci. || - Designed each character's traits in detail.
+- Menentukan patokan, konsep, dan arahan desain utama sebagai acuan pengembangan. || - Set the main design standards, concepts, and direction for development.
+- Menentukan art style yang menjadi acuan semua karakter. || - Set the art style that all the characters follow.
+- Menciptakan lagu "The Song of Feelings to Requiem": melodi, irama, pilihan alat musik, dan suasana tiap bagiannya. || - Created the song "The Song of Feelings to Requiem": its melody, rhythm, choice of instruments, and the mood of each part.
+= AI — Alat Bantu || = AI — Supporting Tool
+- Mengikuti art style pemilik ide untuk membuat karakter lain. || - Followed the idea owner's art style to create the other characters.
+- Menjadi media game engine: menjalankan rancangan pengembang asli sebagai game di web. || - Served as the game engine: turning the original developer's design into a game that runs on the web.
+- Mengaudiokan komposisi musik milik pengembang asli ke suara alat musik. || - Voiced the original developer's music composition with instrument sounds.
+AI hanya alat bantu. Ide, cerita, dialog, aransemen lagu, dan arah kreatif TDEF adalah milik Yehezkiel. || AI was only a supporting tool. TDEF's ideas, story, dialogue, song arrangement, and creative direction belong to Yehezkiel.

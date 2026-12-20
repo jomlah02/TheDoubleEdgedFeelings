@@ -1,0 +1,479 @@
+# TDEF — naskah bagian 1: kelas 4 SD dan kelas 7
+
+%% Prolog: Kelas 4 || Prologue: Grade 4
+
+=== sd_kelas | Trauma di masa lalu || A Scar from the Past
+@cover fade
+@music none
+@card d=4.2 | Cerita ini ditarik dari kisah nyata. || This story is drawn from real events.
+  - Ada yang masih teringat, ada yang sudah hilang. || Some of it is still remembered. Some of it is gone.
+@card | SD Alithedora || SD Alithedora
+  - Kelas 4 || Grade 4
+# Foto-foto kenangan jatuh ke meja, lalu foto terakhir menjadi adegan pertama
+@film 0 16 tahan v=.5
+  @sfx paper at=0.2
+  @sfx paper at=2
+  @sfx paper at=4
+  @sfx paper at=6
+  @sfx paper at=8
+  @sfx paper at=10
+  @sfx paper at=12
+  @sfx whoosh at=13.4
+@scene sdclass memory music=kids amb=class via=cut x=196
+@put yuer 150 right fit=sd
+@put davain 205 left fit=sd
+@put laboret 236 left fit=sd
+@put rodash 300 left fit=sd
+@put n1 340 left fit=sd
+@put n3 368 left fit=sd
+@put angleyn 430 right fit=sd
+@put n6 462 left fit=sd
+@put n5 490 left fit=sd
+@film tutup
+(yuer).think: Waktu itu aja umurku belum sepuluh tahun. || I wasn't even ten years old back then.
+(yuer).neutral: Tapi di kelas, temen-temen sudah mulai ngomongin soal suka-sukaan. Aku sih belum ngerti begituan. || But in class, my friends had already started talking about crushes. I didn't get any of that stuff yet.
+@explore | Pergi ke kelompok kita. || Go to our group
+  spot papan x=330 | Papan tulis || Whiteboard
+    *: Tinggal pelajaran matematika. Angka tujuhnya miring semua tuh. || Just the math lesson left. Look, every seven is leaning over.
+    (yuer).confused: Tujuh tambah delapan... || Seven plus eight...
+    (yuer).neutral: Tangan kiri pose delapan || Left hand makes an eight...
+    (yuer).neutral: Tangan kanan pose tujuh || Right hand makes a seven...
+    (yuer).neutral: Kalo dijumlah sih.... || Add them up and...
+    (yuer).neutral: Lima? || Five?
+    (yuer).happy: Lima belas. Aman. || Fifteen. Nailed it.
+  spot poster x=262 | Kertas di dinding || Papers on the wall
+    *: Jadwal piket. Nama Yuervantio ada di hari Rabu, sapu bagian belakang. || The cleaning roster. Yuervantio is on Wednesday, sweeping the back row.
+  spot kumpul at=davain goal | Ngobrol sama Davain || Talk to Davain
+    davain.tease: Nah, ini dia orangnya. Oy Yuer, Sini. || Ah, there he is. Oy, Yuer, over here.
+    laboret.force: Kita mau bahas hal penting nih. || We're about to discuss something important.
+    yuer.confused: Asli ga? || For real?
+@cam 255 1
+@face yuer right
+davain.force: Emang ada cewek yang kamu suka, Yuer? || So, is there a girl you like, Yuer?
+@emote yuer ?
+@choice
+  - "Suka" itu yang gimana dah? || "Like" in what way, though?
+    yuer.confused: Suka itu yang gimana dulu coy? || Depends, man. What kind of "like"?
+    yuer.happy: "Nasi goreng" aku juga suka || I like fried rice too, you know.
+    yuer.laugh: Ho ho... || Ho ho...
+    laboret.tease: Itu mah kamu aja yang belum makan. || That just means you haven't eaten yet.
+    laboret.laugh: Suka ya suka! Masa ditanya balik. || Like means LIKE! Don't answer a question with a question.
+  - hmm... (diam sebentar) || Hmm... (stay quiet for a moment)
+    @anim yuer idle
+    @wait 0.8
+    laboret.tease: Diem berarti beneran ada tuh. || Going quiet means there really is someone.
+(yuer).think: Yang kepikiran sih emang cuma satu nama. Bukan karena begimana-begimana sih, emg 4tahun belum pernah ngobrol aja. || Only one name came to mind. Not for any special reason, though. It's just that in four years, we'd never once talked.
+@film 25 28.6 tahan v=.6
+yuer.shy: Mungkin Angleyn sih. || Maybe Angleyn, I guess.
+@film 29 31.6 tahan v=.6
+rodash.surprised: HAH!? || HUH!?
+@film tutup
+@music none
+@emote rodash !
+@anim rodash cheer
+rodash.confused: Seorang Yuer? Suka sama Angleyn? || Yuer, of all people? Likes Angleyn?
+rodash.happy: Aku lebih percaya guru matematika kita hari ini ga masuk! || I'd sooner believe our math teacher isn't coming in today!
+rodash.laugh: Muahahahahaha! || Muahahahahaha!
+@shake 0.3
+@anim rodash idle
+@emote davain sweat &
+@cam angleyn 0.9
+@face angleyn left
+@emote angleyn !
+@wait 0.3
+n6: Eh, denger nggak barusan? || Hey, did you hear that?
+n5: Yuer suka sama Angleyn, katanya. || Yuer likes Angleyn, apparently.
+@walk angleyn 372
+@music kids
+@film 40 43.6 tahan v=.5
+angleyn.angry: Woy, Yuer? Kita tuh ga pernah kenal ya... || Hey, Yuer? We've never even known each other...
+angleyn.tease: Jujur, masih mending Davain daripada kamu, setidaknya aku bisa suka sama dia karena orangnya manis. || Honestly, even Davain's a better pick than you. At least I could like him, because he's sweet.
+@film tutup
+@cam yuer 0.8
+@anim yuer sad
+@emote davain sweat
+davain.surprised: Lah, kok jadi aku? || Huh? Why me?
+@film 44 47.6 tahan v=.6
+laboret.laugh: HAHAHA! || HAHAHA!
+semua: Cieee... ditolaaak! || Ooooh... rejected!
+laboret.neutral: Kasian banget loh si Yuer ini || Man, I feel so bad for Yuer.
+laboret.tease: Mana masih muda || And he's still so young, too.
+yuer.shy: Apaaan sih aboret... || Oh, come on, Aboret...
+@film tutup
+(yuer).shy: ADUH, Sakitnya bukan karena di tolak coy... || OUCH. And it's not the rejection that hurts, man...
+(yuer).neutral: Lebih kearah malu ini mah, malu banget gila. || It's more the embarrassment. Like, insanely embarrassing.
+
+=== sd_halaman | Hambar yang tak terasa || Bland, Barely Felt
+@scene sdyard memory via=wipe music=kids amb=outside
+@card | Menjelang akhir kelas 4 || Near the end of Grade 4
+
+@put yuer 204 right seat fit=sd y=136
+@put laboret 226 left seat fit=sd y=136
+@put davain 334 right seat fit=sd y=136
+@put angleyn 358 left seat fit=sd y=136
+@put n1 430 left fit=sd pace=400:500
+@put n7 90 right fit=sd pace=60:170
+@cam 260
+@wait 0.5
+*: Angleyn ternyata beneran benar suka sama Davain dan sudah mengatakannya langsung. || It turned out Angleyn really, truly did like Davain, and she had told him so herself.
+@cam 330 1.2
+@anim angleyn give
+angleyn.happy: Aaa, Buka mulutnya doooong. || Say "aaah". Come ooon, open up.
+davain.shy: Aku bisa makan sendiri kok... || I can feed myself, you know...
+@emote angleyn heart
+@cam 220 1.2
+@anim yuer sit
+laboret.tease: Udh jangan diliatin terus, sakit hati kau nanti, hahaha. || Quit staring, you'll break your own heart, hahaha.
+yuer.neutral: Siapa yang ngeliatin? Orang aku lagi ngunyah. || Who's staring? I'm just chewing here.
+laboret.laugh: Berarti sambil ngunyah, Hahaha || So you're staring while you chew, hahaha.
+@anim laboret sitlaugh
+yuer.laugh: Hahaha, udah ah! || Hahaha, okay, stop!
+@wait 0.4
+(yuer).think: Terpesona sama seseorang itu beda dari mencintai. Waktu itu aku belum tahu cara menjelaskannya. || Being fascinated by someone isn't the same as loving them. I just didn't know how to explain it back then.
+(yuer).neutral: Yang jelas, sejak hari itu aku nggak lagi dekat-dekat sama perempuan mana pun. || Either way, from that day on I kept my distance from girls.
+
+%% Bab 1: Lembaran Baru || Chapter 1: A New Page
+
+=== mpls | Masa Pengenalan Sekolah || School Orientation
+@cover phone
+@music none
+@card | Juli 2021 || July 2021
+  - Pandemi COVID-19. Dari sekolah, pindah ke kamar tidur. || The COVID-19 pandemic. From the classroom to the bedroom.
+@scene room_day morning music=online amb=room fx=dust via=phone
+@put yuer 100 right fit=casual
+@wait 0.4
+(yuer).neutral: Hari pertama SMP. Seragam belum pernah dipake selain ke depan kamera. || First day of junior high. I'd never worn the uniform for anything except the camera.
+@explore | Masuk ke Zoom MPLS hari pertama || Join the first orientation day on Zoom
+  spot kasur x=70 | Kasur || Bed
+    (yuer).neutral: Keliatan empuk. Godaan terbesar saat Pembelajaran Jarak Jauh nih. || Looks so soft. The greatest temptation of remote learning.
+    yuer.tease: Nggak ah. Nanti kebablasan sampai lulus. || Nah. I'd end up sleeping through to graduation.
+  spot rak x=152 | Rak buku || Bookshelf
+    *: Buku paket kelas 7. Yang paling sering dibuka cuma IPA di bagian biologi. || Grade 7 textbooks. The only one that gets opened much is science, for the biology part.
+  spot poster x=172 y=20 | Poster || Poster
+    *: Poster cita-cita: ingin menjadi profesor. Ditempel waktu SD dan belum ada alasan buat dicabut. || A dream-job poster: I want to be a professor. It's been up since elementary school, and there's never been a reason to take it down.
+  spot jendela x=72 y=24 | Jendela || Window
+    *: Jalanan di luar sepi. Sudah berbulan-bulan begitu. || The street outside is empty. It's been that way for months.
+  spot pc x=250 y=62 goal | Nyalakan komputer || Turn on the computer
+    @sit yuer 232 y=128
+    @sfx key
+    @wait 0.5
+@objective
+*: SMP Starydack. MPLS hari pertama: upacara pembukaan, pidato, dan pengumuman. Semuanya lewat satu layar. || SMP Starydack. Orientation, day one: an opening ceremony, speeches, and announcements. All of it on a single screen.
+@call open zoom guru yuer:off n1:off n5:off n2:off n7:off n3:off n6:off fit=casual | MPLS Daring - Hari 1 || Online Orientation - Day 1
+guru: Selamat datang, anak-anak. Meskipun belum bisa bertemu langsung, kalian tetap bagian dari keluarga besar SMP Starydack. || Welcome, everyone. Even though we can't meet in person yet, you're all part of the SMP Starydack family.
+guru: Mohon mikrofonnya dimatikan dulu, ya. || Please keep your microphones muted.
+n3: BU, INI GIMANA CARA MATIINNYA? || MA'AM, HOW DO I MUTE THIS?
+guru.pout: ...Ya, malah langsung dipraktekin. || ...Right, and there's our live demonstration.
+*: Yuervantio ketawa sendirian di kamar. || Yuervantio laughs alone in his room.
+@call close
+@hari 1 2
+*: Hari kedua: ice breaking, jadwal pelajaran, pendaftaran OSIS, lalu pembagian kelas. || Day two: ice breakers, the class schedule, student council sign-ups, and class assignments.
+yuer.neutral: Mana nama gw nih? Ga keliatan kah? || Where's my name? Am I not on here?
+yuer.neutral: Oh, 7A || Oh, 7A.
+yuer.think: Ceweknya banyak juga di kelas ini. || There are quite a lot of girls in this class.
+
+=== pbb | Rasa yang dipaksakan || A Forced Feeling
+@scene room_day morning music=online amb=room via=tiles fx=dust
+@put yuer 232 right seat fit=pramuka y=128
+@card | Rabu, hari ketiga MPLS || Wednesday, orientation day three
+@wait 0.3
+*: Hari ini upacara pramuka. Beberapa siswa diminta menyalakan kamera dan mempraktikkan gerakan PBB. || Today is the scouting ceremony. Some students are asked to turn on their cameras and demonstrate basic marching drills.
+@call open zoom pembina yuer:off loren:off n2:off n7:off n1:off n5:off n4:off fit=pramuka | Upacara Pramuka Daring || Online Scouting Ceremony
+pembina: Baik, yang saya panggil silakan nyalakan kameranya dan ikuti aba-aba. || All right. If I call your name, turn on your camera and follow the commands.
+n2: Aduh, maaf Pak, saya lagi nemenin mama jemur baju... || Oh, sorry, sir, I'm helping my mom hang the laundry...
+pembina: Jemurannya sudah siap grak. Kamunya yang belum. || The laundry is standing at attention. You're not.
+(yuer).tease: Jangan aku, jangan aku, jangan aku... || Not me, not me, not me...
+pembina: Berikutnya. Loren Verbetha. || Next. Loren Verbetha.
+@call cam loren on
+loren.shy: I-iya, Pak. Sudah kelihatan? || Y-yes, sir. Can you see me?
+@wait 0.6
+@call expr yuer surprised
+(yuer).surprised: ... || ...
+pembina: Bagus. Terima kasih, Loren. || Good. Thank you, Loren.
+loren.happy: Terima kasih, Pak. || Thank you, sir.
+@call cam loren off
+pembina: Terakhir. Yuervantio Garzarret. || And last, Yuervantio Garzarret.
+yuer.surprised: Hah? || Huh?
+@stand yuer
+@call cam yuer on
+yuer.neutral: Siap, Pak. || Ready, sir.
+@game pbb
+pembina: Nah! Ini. Ini yang paling bagus. Gerakannya tegas, hitungannya pas. || There! That. That's the best one today. Sharp movements, perfect count.
+guru2: Iya, bagus sekali. Yang lain bisa dicontoh, ya. || Yes, very well done. The rest of you can learn from that.
+yuer.shy: Terima kasih, Pak, Bu. || Thank you, sir, ma'am.
+pembina: Silakan, kameranya boleh dimatikan lagi. || You may turn your camera off again.
+@call cam yuer off
+@call close
+@sit yuer 232 y=128
+@music none
+@wait 0.8
+(yuer).think: Dilihatin banyak orang gitu, malah keingat kelas 4 pas dipermalukan di depan semua orang. || Having all those people watch me reminded me of Grade 4, when I got humiliated in front of everyone.
+(yuer).confused: Kayak nya, gw harus pilih 1 perempuan yang harus gw sukain deh, kalo ngga nanti gw beneran jadi gay nih. || I think I have to pick one girl and make myself like her, or I'll seriously turn out gay.
+*: ...Pikiran anak dua belas tahun memang bisa seliar itu. || ...A twelve-year-old's mind really can run that wild.
+@music sweet
+@film 62 67.6 tahan v=.6
+(yuer).think: Lalu, aku ingat cewek yang tadi disuruh nyalain kamera juga. || Then I remembered the girl who'd been told to turn on her camera too.
+@film 68 71.6 tahan v=.6
+(yuer).shy: Loren Verbetha. || Loren Verbetha.
+(yuer).happy: Oke. Aku akan coba menyukai dia. Entah gimana caranya. || Okay. I'm going to try to like her. Somehow.
+@film tutup
+
+=== bk | Masa Pengenalan || Introductions
+@scene room_day none music=online amb=room via=tiles fx=dust
+@put yuer 232 right seat fit=casual y=128
+@card | Keesokan harinya || The next day
+*: Pelajaran pertama: Bimbingan Konseling. Tugasnya cuma satu, saling berkenalan. || First class: Guidance and Counseling. Only one task: get to know each other.
+@call open zoom guru2 yuer colant loren:off n5:off n2:off n7:off fit=casual | 7A - Bimbingan Konseling || 7A - Guidance and Counseling
+guru2: Boleh tukar kontak atau media sosial juga, biar enak ngobrolnya. || Feel free to swap contacts or socials too, so it's easier to chat.
+n5: Eh, kamu Yuervantio yang kemarin terakhir itu, kan? || Hey, you're Yuervantio, the last one from yesterday, right?
+n2: Yang PBB! Keren banget, sumpah. Kelihatan pinter juga. || The marching guy! That was so cool. You look smart, too.
+yuer.shy: Hehe, makasih. Kebetulan doang itu. || Hehe, thanks. That was just luck.
+(yuer).neutral: Banyak yang minta kenalan. Kebanyakan formal. Nama, nomor WA, selesai. || Lots of people wanted to connect. Most of it was formal. Name, number, done.
+colant.happy: Yuervantio! Bro, lu kemarin latihan di mana? Di depan cermin, ya? || Yuervantio! Bro, where'd you practice? In front of a mirror?
+yuer.laugh: Depan kipas angin. || In front of the fan.
+colant.laugh: Pantesan rapi, dipimpin kipas. || No wonder you were so neat. You had the fan leading you.
+yuer.happy: Nama lu Colant, kan? || You're Colant, right?
+colant.happy: Panggil Colant aja. Main game apa lu? || Just call me Colant. What games do you play?
+(yuer).happy: Nah. Yang ini beda nih. Ngobrol sama dia rasanya enak cuy, nggak perlu mikir. || See, this one was different. Talking to him was just nice, man. I didn't have to think.
+colant.happy: Ntar mabar, ya. Gw chat. || Let's play later. I'll message you.
+@call close
+@wait 0.4
+*: Dari semua cowok di kelas 7, Colant saja satu-satunya yang jadi teman dekat Yuervantio. || Out of all the boys in Grade 7, Colant was the only one who became Yuervantio's close friend.
+
+=== chat_pertama | Niat untuk berteman || Just Meaning to Be Friends
+@scene room_dusk dusk music=sweet amb=room via=wipe
+@put yuer 88 right seat fit=casual y=124
+@put yuer 150 right fit=casual
+@wait 0.4
+(yuer).think: Grup kelas sudah jadi. Nama dia ada di sana. || The class group was up. Her name was in there.
+(yuer).confused: Tadi di Zoom aku nggak berani nyapa. Masa sekarang juga nggak? || I didn't dare say hi on Zoom. Am I really going to chicken out again?
+@explore | Beranikan diri kirim pesan || Work up the courage to send a message
+  spot jendela x=72 y=24 | Lihat ke luar || Look outside
+    *: Langitnya oranye. Waktu yang pas buat nekat. || The sky's orange. The perfect time to be reckless.
+  spot rak x=152 | Baca buku dulu || Read a book first
+    *: Halaman 12. Sel hewan dan sel tumbuhan. || Page 12. Animal cells and plant cells.
+    yuer.confused: Aku udah baca halaman ini tiga kali. || I've read this page three times already.
+    yuer.laugh: Soalnya itu baru pembuka doang. || And that's only the introduction.
+  spot hp x=214 y=80 goal | Ambil HP || Pick up the phone
+    @anim yuer phone
+@chat open loren time=16:48 | online || online
+@chat out | Halo, ini Loren kan ya? Aku Yuervantio || Hi, this is Loren, right? I'm Yuervantio
+@chat typing 1.8
+@chat in | Haloo iyaa bener || Hiii yes that's me
+@chat in | Kamu yang kemarin PBB terakhir itu kan?? || You're the one who went last in the marching thing, right??
+(yuer).shy: Dia ingat. || She remembered.
+@choice
+  - Iya, yang gerakannya kayak robot || Yeah, the one who moved like a robot
+    @chat out | Iya, yang gerakannya kayak robot itu || Yeah, the one who moved like a robot
+    @chat in | Wkwkwk engga, bagus kok!! || Hahaha no, it was good!!
+  - Iya. Kamu juga kemarin dipanggil, kan? || Yeah. You got called on too, right?
+    @chat out | Iya. Kamu juga kemarin disuruh nyalain kamera kan || Yeah. They made you turn on your camera too, right
+    @chat in | Aduhh jangan diingetin, aku malu banget wkwk || Ughh don't remind me, I was so embarrassed haha
+    @chat out | Malu buat bilang itu bagus ya? wkwkwkw || Too shy to admit you did great, huh? hahaha
+@chat time 17:10
+@chat out | Btw, kamu dulu SD nya di mana? Aku di SD Alithedora || Btw, where did you go to elementary school? I was at SD Alithedora
+*: Mereka saling cerita asal SD, tempat tinggal, umur, lalu game yang sering dimainkan. || They traded stories about elementary schools, neighborhoods, ages, and the games they played most.
+@chat time 18:02
+@chat in | Kamu main game apa aja?? || What games do you play??
+@chat out | Banyak sih, tapi lebih sering mabar pas malem sama Colant || A bunch, but mostly I play with Colant at night
+@chat in | Wahh kapan-kapan ajakin aku dong || Ooh invite me sometime
+@chat time 18:41
+@chat sys | Balasannya kadang lama. Dua-duanya. || The replies were slow sometimes. On both sides.
+@chat in | Udah dulu yaa, aku dipanggil makan || Gotta go, dinner's ready
+@chat out | Oh, ywd. Makasih udah ngobrol ya || Oh, okay then. Thanks for chatting
+@chat in | Aman! Seru kok || No worries! It was fun
+@wait 0.6
+@chat close
+@anim yuer idle
+(yuer).happy: Dua jam. Nggak kerasa. || Two hours. It didn't feel like it.
+@emote yuer note
+
+=== vc_lima | Pertemuan Pertama || First Meeting
+@scene room_day warm music=online amb=room via=blinds fx=dust
+@put yuer 150 right fit=casual
+@card | Keesokannya, sekitar pukul 15.45 || The next day, around 3:45 PM
+@wait 0.4
+@ring n5 | Loren & 3 Orang Tak Dikenal Lainnya || Loren & 3 Unknown Numbers
+yuer.confused: Grup? Nomornya ada yang nggak kusimpan... || A group call? Some of these numbers aren't in my contacts...
+@sit yuer 232 y=128
+@anim yuer sitphone
+@call open wa loren yuer varelia jozia walley fit=casual | Group Call || Group Call
+@music sweet
+loren.happy: Haii Yuer! || Hiii Yuer!
+(yuer).surprised: Loren... || Loren...
+jozia.happy: Oh, ini yang namanya Yuer? || Oh, so this is Yuer?
+walley.happy: Yang PBB itu yak? || The marching guy, yeah?
+varelia.happy: Jangan langsung nanya begitu dong, kasihan. || Hey, don't grill him right away, poor guy.
+loren.shy: Maaf ya, aku yang ngajak mereka telepon bareng. Nggak ganggu kan? || Sorry, calling all together was my idea. We're not bothering you, are we?
+@choice
+  - Nggak kok, santai || Not at all, no worries
+    yuer.shy: Nggak kok, Emang lagi santai juga. || Not at all. I was just chilling anyway.
+    jozia.tease: Santai katanya, tapi kupingnya merah. || He says "no worries", but his ears are red.
+  - Aku cowok sendiri, nih? || Am I the only guy here?
+    yuer.confused: Ini... aku cowok sendiri? || So... I'm the only guy here?
+    walley.laugh: Anggap aja ketua kelas. || Just pretend you're the class president.
+varelia.happy: Yuer anaknya pendiem kah? || Are you the quiet type, Yuer?
+yuer.shy: Lebih ke... bingung mau mulai dari mana. || It's more like... I never know where to start.
+loren.laugh: Ya udah, kamu jawab-jawab aja. Aku yang nanya. || Fine, you just answer. I'll ask the questions.
+(yuer).shy: Suaranya enak didengar. Aku sampai lupa buat jawab. || Her voice was so nice to listen to, I even forgot to answer.
+@call close
+@anim yuer sitphone
+@wait 0.4
+*: Sejak sore itu, mereka berlima sering teleponan. Konsisten seminggu. || From that afternoon on, the five of them called each other often. Every day for a week.
+
+=== colant_mabar | Relasi Dua Sisi || Two Sides of Friendship
+@scene room_day morning music=friends amb=room via=tiles fx=dust
+@put yuer 232 right seat fit=casual y=128
+@anim yuer sitphone
+@wait 0.3
+@call open wa colant yuer fit=casual | Colant || Colant
+colant.happy: Pagi, Komandan. || Morning, Commander.
+yuer.laugh: Masih aja dibahas. || You're still on about that.
+colant.tease: Gw denger lu tiap sore telponan sama cewek-cewek ye? || So I hear you're on the phone with girls every afternoon, huh?
+yuer.shy: Cuma grup doang itu... || It's just a group call...
+colant.laugh: Grup isinya empat cewek sama lu doang. Itu mah bukan grup namanya, Ospek || Four girls and you. That's not a group, that's a hazing.
+yuer.laugh: Udah ah, login buruan... || Okay, enough, just log in already...
+@call close
+@game mabar with=colant t=30
+  @main atas colant at=3
+  @main tengah yuer at=3 sampai=9
+  @main ungu yuer at=12.2
+  @main ungu yuer at=16
+  @bark colant at=3 | Gw atas, lu tengah! || I'll take top, you take middle!
+  @bark yuer at=8 | Oke, oke. || Okay, okay.
+  @bark colant at=13 | Ungu tuh, yang ungu! Tebel! || The purple one, the purple one! It's tanky!
+  @bark colant at=20 | Lu jago juga ye, kapten. || You're pretty good, Captain.
+  @bark yuer at=25 | Diajarin kipas angin. || The fan taught me.
+colant.happy: GGWP. Ntar malem lagi? || GGWP. Again tonight?
+yuer.happy: Gas. || Let's go.
+(yuer).happy: Pagi sama Colant. Sore sama mereka. Kadang malamnya mabar lagi. || Mornings with Colant. Afternoons with them. Some nights, more games.
+(yuer).think: Dan dari semua suara itu, ada satu yang selalu kutunggu. || And out of all those voices, there was one I always waited for.
+
+=== confess1 | Ikatan 2 Arah || A Two-Way Bond
+@scene room_dusk dusk music=none amb=room via=wipe
+@put yuer 150 right fit=casual
+@card | Sekitar seminggu kemudian || About a week later
+(yuer).shy: Kayaknya aku jadi beneran suka deh sama dia. || I think I'm actually starting to like her for real.
+(yuer).think: Awalnya cuma nyoba-nyoba. Sekarang sudah bukan coba-coba lagi. || At first I was only trying it out. It's not just a trial anymore.
+@wait 0.5
+@ring loren | Loren || Loren
+yuer.surprised: Loh? Bukan grup? Cuma dia? || Huh? Not the group? Just her?
+@sit yuer 232 y=128
+@anim yuer sitphone
+@call open wa loren yuer fit=casual | Panggilan - Loren || Call - Loren
+@music sweet
+loren.shy: Halo Yuer... lagi sibuk nggak? || Hi, Yuer... are you busy?
+yuer.shy: Nggak kok. Napa Ren? || Nope. What's up, Ren?
+loren.shy: Ini cuma kita berdua ya. Yang lain nggak tahu. || It's just the two of us, okay? The others don't know.
+@wait 0.7
+loren.confused: Aku mau bilang... || I wanted to say...
+loren.shy: aku suka sama kamu. || I like you.
+(yuer).neutral: HAH? Jantungku berdebar kencang. || HUH? My heart's pounding.
+@call expr yuer surprised
+@wait 1
+(yuer).shy: Di kepalaku ada banyak kalimat. Nggak ada satu pun yang keluar. || There were so many sentences in my head. None of them came out.
+@choice
+  - Aku juga, Ren || Me too, Ren
+    yuer.shy: Mmm... || Umm...
+    yuer.neutral: Aku juga, Ren. || Me too, Ren.
+  - Boleh. Maksudnya... iya || Sure. I mean... yes
+    yuer.surprised: Boleh... || Sure...
+    yuer.neutral: Eh, maksudnya... iya. || Wait, I mean... yes.
+    yuer.shy: Aku juga... || Me too...
+    loren.laugh: Wkwkwk, "boleh" katanya. || Hahaha, "sure", he says.
+loren.happy: Beneran? || Really?
+yuer.happy: Beneran. || Really.
+@call close
+@anim yuer sitlaugh
+@emote yuer heart
+@wait 0.5
+
+=== hubungan1 | Menemani Dalam Rentang Waktu || Company Through the Hours
+@scene room_day morning music=sweet amb=room via=iris fx=dust
+@put yuer 150 right fit=casual
+@anim yuer phone
+@chat open loren time=06:12 | online || online
+@chat in | udh bangun belum || are you up yet
+@chat out | Udah dari tadi. Nungguin kamu chat || Been up. Was waiting for your text
+@chat in | Bohongg. Kamu baru melek kan || Liarrr. You just opened your eyes
+@chat out | wkwkwk, ketawan. || hahaha, busted.
+@chat in | Wkwkwk semangat ya zoomnyaaa || Hahaha good luck with Zoooom
+@chat close
+@scene room_dusk warm via=tiles music=sweet amb=room
+@put yuer 232 right seat fit=casual y=128
+@anim yuer work
+@call open wa loren yuer fit=casual | Loren || Loren
+loren.happy: Aku lagi masak telur, mau lihat ga? || I'm making eggs. Wanna see?
+loren.happy: Titisan Chef Renata nih. || You're looking at the next Chef Renata.
+yuer.happy: Wangi nggak tuh? || Does it smell good, though?
+loren.surprised: Eh. Agak gosong. || Uh. It's a little burnt.
+yuer.laugh: Itu namanya matang sempurna. || That's called well done.
+loren.confused: YUER! || YUER!
+loren.laugh: Kamu ngerjain tugas aja sana. Jangan ngeliatin telur aku. || Go do your homework. Stop looking at my eggs.
+yuer.tease: Ini lagi ngerjain. Progres udah sampe nomor tiga nih. || I'm on it. I've already made it to number three.
+loren.tease: Dari tadi nomor tiga terus. || You've been on number three this whole time.
+yuer.laugh: Soalnya barusan lagi ngerjain kamu. || That's because I was busy messing with you just now.
+@call close
+(yuer).think: Aku kaku kalau ngobrol sama cewek. Nyari topik nggak bisa. Tapi kalau dia yang mulai, aku bisa terus. || I'm stiff around girls. I can't come up with topics. But if she started one, I could keep going.
+(yuer).happy: Untungnya Dia selalu mulai. || Luckily, she always started one.
+(yuer).neutral: Dia juga terlihat bahagia, aku juga jadi seneng lihatnya || She looked happy too, and seeing that made me happy.
+# Pagi, sore, malam: layar belah dua
+@film 88 110 tahan v=.6
+loren.happy: Udah malem loh, kamu belum ngantuk? || It's late, you know. Aren't you sleepy?
+yuer.shy: Belum. Kamu? || Not yet. You?
+loren.laugh: Udah dari tadi. Tapi sayang aja kalau ditutup. || Have been for a while. I just don't feel like hanging up.
+yuer.happy: Ya udah, lima menit lagi. || Okay then, five more minutes.
+*: Lima menitnya jadi satu jam. || Five minutes turned into an hour.
+@film tutup
+
+=== ghosting1 | Akhir Yang Cepat || A Quick Ending
+@cover fade
+@music none
+@scene room_night night music=none amb=night
+@put yuer 88 right seat fit=casual y=124
+@anim yuer sitphone
+@card | Beberapa hari kemudian || A few days later
+@chat open loren time=19:30 | terakhir dilihat baru saja || last seen just now
+@chat out | Ren, lagi apa? || Ren, what are you up to?
+@chat typing 2.2
+@wait 0.8
+@chat time 21:47
+@chat in | Maaf baru bales || Sorry, just saw this
+@chat out | Gapapa. Mau telpon? || It's fine. Wanna call?
+@wait 1.2
+@chat day time=08:05 bg=room_day tint=morning | Keesokannya || The next day
+@chat out | Pagi Ren. Udah bangun belum? || Morning, Ren. Are you up yet?
+@wait 1.4
+@chat day time=20:15 bg=room_night tint=night via=wipe | Malamnya || That night
+@chat status | terakhir dilihat 20.14 || last seen 8:14 PM
+@wait 1.4
+(yuer).confused: Padahal baru kemarin masih ramai. || Just yesterday she'd been so chatty.
+@chat day time=19:40 via=blinds | Keesokannya lagi || And the day after that
+@chat out | Kamu sibuk ya? || Are you busy?
+@wait 2
+@chat close
+@anim yuer sitsad
+@film 112 120 tahan v=.6
+*: Sekitar hari kelima, Loren mengakhiri hubungan itu. || Around the fifth day, Loren ended it.
+*: Alasannya, dia lebih suka berteman dengan banyak cowok sekaligus. Termasuk Yuervantio. || Her reason was that she'd rather be friends with many boys at once. Yuervantio included.
+*: Kata-kata persisnya sudah tidak teringat. || The exact words are no longer remembered.
+@film tutup
+@wait 0.8
+(yuer).sad: Jadi teman biasa ya? || So, just friends now?
+(yuer).sad: Aku nggak bisa nih. Nggak ngobrol sama dia udah kayak nggak ada apa-apa ni hidup. || I can't do this. Not talking to her makes life feel like there's nothing in it.
+(yuer).sad: Duh, perasaannya masih ada. || Ugh, the feelings are still there.
+@wait 0.6
+@chat open colant time=22:20 | online || online
+@chat in | Bro, login ga? || Bro, you logging in?
+@chat out | Gas!!! || Let's go!!!
+@chat out | Ada hati yang sedang tersakiti nih || There's a wounded heart over here
+@chat out | Ijin bantai || Permission to wreck everyone
+@chat in | Ywd, langsung login || Alright, log in then
+@chat in | Jangan banyak gaya || Don't get cocky
+@wait 0.6
+@chat out | Wuih, ga percaya lu? || Whoa, you don't believe me?
+@chat close
+@anim yuer sit
+*: Sisa kelas 7 berlalu begitu. Pagi, siang, malam. Satu layar yang sama. || The rest of Grade 7 passed like that. Morning, noon, night. The same one screen.
+@cam 72 2.5
+@zoom 1.5 2.5

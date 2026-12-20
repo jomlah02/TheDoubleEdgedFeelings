@@ -1,0 +1,11 @@
+{
+  "credits": {
+    "file": "lagu-tdef-2.mp3",
+    "gain": 0.48,
+    "lead": 0.15
+  },
+  "ending": {
+    "file": "lagu-ending.mp3",
+    "gain": 0.6
+  }
+}
