@@ -1,4 +1,5 @@
 // Identitas 25 karakter.
+import { nama } from './nama';
 import { settings } from '../core/core';
 import { manifest } from '../game/world';
 export interface Cast { id: string; full: string; nick: string; short: string }
@@ -29,6 +30,8 @@ export const CAST: Cast[] = [
   ['yuan', 'Desyarah Yuandee', 'Yuandee', 'Yuan'],
   ['giboron', 'Giboron Dexterdam', 'Giboron', 'Giboron'],
 ].map(([id, full, nick, short]) => ({ id, full, nick, short }));
+// Nama tokoh utama bisa diganti pemain, jadi selalu dibaca dari data/nama.ts.
+for (const k of ['full', 'nick', 'short'] as const) Object.defineProperty(CAST.find(c => c.id === 'yuer')!, k, { get: () => nama[k], enumerable: true });
 const BY = new Map(CAST.map(c => [c.id, c]));
 // Pembicara tanpa nama
 const EXTRA: Record<string, [string, string]> = {

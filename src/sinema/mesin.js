@@ -29,7 +29,7 @@ export const kanvas = (w, h) => { const c = document.createElement('canvas'); c.
 const besar = new Map(); let pakai = 0;
 // Salinan yang sudah diperbesar s kali. Yang lama tidak dipakai dibuang supaya memori tidak penuh.
 let isiMemori = 0, BATAS = 3.5e8;
-export const atur = { akar: '/assets/', lagu: true, en: false, gerbang: null, mutu: 'high' }; // lagu: judul lagu ikut tampil; gerbang: letak Yuer saat adegan permainan bersambung ke penutup
+export const atur = { akar: '/assets/', lagu: true, en: false, gerbang: null, mutu: 'high', nama: s => s }; // lagu: judul lagu ikut tampil; gerbang: letak Yuer saat adegan permainan bersambung ke penutup
 export function siapkanLayar(k, batas, gambar) { if (k !== K) { for (const e of besar.values()) e.c.width = 0; besar.clear(); isiMemori = 0; } K = k; BATAS = batas; ambil = gambar; }
 export function kosongkan() { for (const e of besar.values()) e.c.width = 0; besar.clear(); isiMemori = 0; }
 const ukuran = v => v > 7.5 && atur.lagu ? 12 : K >= 6 || v > 4.6 ? 6 : 4;

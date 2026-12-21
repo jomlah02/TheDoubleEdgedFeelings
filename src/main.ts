@@ -4,6 +4,9 @@ import './style.css';
 import { $, Abort, TRY, abortAll, bindInput, clearSave, clock, input, onLang, onSaveFail, onSettings, markProgress, readEnd, readProgress, readSave, setSetting, settings, t, tick, tr, type Settings } from './core/core';
 import { amb, music, sfx, suspend, unlock } from './core/audio';
 import { World, loadAll } from './game/world';
+import { tanyaNama } from './ui/nama';
+import { pakaiNama } from './data/nama';
+import { bacaRiwayat, hapusRiwayat } from './ui/riwayat';
 import { UI } from './ui/ui';
 import { ending } from './ui/credits';
 import { Runner } from './story/runner';
@@ -16,7 +19,7 @@ const valid = (s: string) => sections.some(q => q.id === s);
 
 const stage = document.getElementById('stage')!, view = document.getElementById('view') as HTMLCanvasElement;
 if (!view.getContext || !view.getContext('2d') || !('ResizeObserver' in window)) { document.body.textContent = t('noCanvas'); throw new Error('no canvas'); }
-const world = new World(view), ui = new UI(stage); ui.world = world;
+const world = new World(view), ui = new UI(stage); ui.world = world; ui.sections = sections;
 const run = new Runner(world, ui, sections, () => void menu(), () => void sceneError());
 let mode: 'title' | 'menu' | 'game' | 'credits' = 'title', menuEl: HTMLElement | null = null;
 
@@ -51,11 +54,11 @@ async function menu() {
   if (readSave(valid).state === 'bad' && await ui.confirm('badTitle', 'badBody', 'badYes')) { clearSave(); draw(); }
 }
 function closeMenu() { menuEl?.remove(); menuEl = null; stage.classList.remove('inmenu'); }
-async function fresh() { if (readSave(valid).state !== 'none' && !await ui.confirm('newTitle', 'newBody', 'newYes')) return; begin(sections[0].id, []); }
+async function fresh() { if (readSave(valid).state !== 'none' && !await ui.confirm('newTitle', 'newBody', 'newYes')) return; const n = await tanyaNama(ui); if (n === undefined) return; pakaiNama(n); hapusRiwayat(); begin(sections[0].id, []); }
 function resume() { const s = readSave(valid); if (s.save) begin(s.save.sec, s.save.flags); }
 // Simpanan dari versi lama belum punya catatan bab; isi dari titik simpannya.
 function seed() { const sv = readSave(valid).save; if (!sv) return; const pr = readProgress(), at = sections.findIndex(q => q.id === sv.sec); for (let i = 0; i <= at; i++) if (!pr[sections[i].id]) markProgress(sections[i].id, i === at ? sv.flags : []); }
-function begin(sec: string, flags: string[]) { seed(); mode = 'game'; closeMenu(); ui.log = []; clock.paused = false; void ui.cover('iris', .5).then(() => run.start(sec, flags), () => { }); }
+function begin(sec: string, flags: string[]) { seed(); mode = 'game'; closeMenu(); ui.log = bacaRiwayat(); clock.paused = false; void ui.cover('iris', .5).then(() => run.start(sec, flags), () => { }); }
 // Bab terbuka sampai bagian yang sudah dicapai; tombol Kredit baru ada setelah tamat.
 // Sub-bab terbuka begitu pernah dicapai; bab terbuka bersama sub-bab pertamanya.
 function chapters() {
@@ -72,13 +75,14 @@ function openChapters() {
   C.forEach((c, k) => { const n = tr(c.name), i = n.indexOf(':'), open = c.sub[0].open, b = $<HTMLButtonElement>('<button type="button"><small></small><b></b></button>'); b.querySelector('small')!.textContent = i < 0 ? '' : n.slice(0, i); b.querySelector('b')!.textContent = open ? n.slice(i + 1).trim() : t('locked'); b.disabled = !open; b.onclick = () => { sfx('move'); pilih(k); }; L.append(b); });
   const kini = C.findIndex(c => c.sub.some(q => q.kini)), akhir = C.reduce((a, c, k) => c.sub[0].open ? k : a, 0), mulai = kini < 0 ? akhir : kini; pilih(mulai); (m.querySelector('.bk') as HTMLElement).onclick = close; ui.focusNav(m); const on = L.children[mulai] as HTMLButtonElement; if (!on.disabled) on.focus({ preventScroll: true }); on.scrollIntoView({ block: 'nearest' });
 }
+// Nama di halaman ini selalu nama asli, tidak ikut nama pilihan pemain (karena itu tidak lewat tr).
 // Isinya ada di src/story/TENTANG.txt (bisa diubah lewat EDITOR-TEKS.bat).
 function openAbout() {
   const { m, close } = ui.modal('about', `<h3>${t('about')}</h3><div class="txt" tabindex="-1"></div><footer><button type="button" class="pri bk">${t('back')}</button></footer>`), box = m.querySelector('.txt')!;
   // "== " judul, "= " subjudul, "- " butir, "Label: isi" baris info, selain itu paragraf biasa.
   let ul: HTMLElement | null = null; const put = (tag: string, txt: string, to: Element = box) => { const e = document.createElement(tag), k = tag === 'li' || tag === 'div' ? txt.match(/^([^:.]{2,32}): (.+)$/) : null; if (k) { const b = document.createElement('b'); b.textContent = k[1] + ': '; e.append(b, k[2]); } else e.textContent = txt; to.append(e); return e; };
   about.split(/\r?\n/).map(l => l.trim()).filter(l => l && !l.startsWith('#')).forEach(l => {
-    const i = l.indexOf('||'), x = i < 0 ? l : tr([l.slice(0, i).trim(), l.slice(i + 2).trim()]), [, mk, s] = x.match(/^(==|=|-)?\s*(.*)$/)!;
+    const i = l.indexOf('||'), x = i < 0 ? l : (settings.lang === 'en' && l.slice(i + 2).trim()) || l.slice(0, i).trim(), [, mk, s] = x.match(/^(==|=|-)?\s*(.*)$/)!;
     if (mk === '-') { ul ||= put('ul', ''); put('li', s, ul); return; } ul = null; if (mk === '==' && !box.childElementCount) { m.querySelector('h3')!.textContent = s; return; } put(mk === '==' ? 'h4' : mk === '=' ? 'h5' : /^[^:.]{2,32}: /.test(s) ? 'div' : 'p', s);
   });
   (m.querySelector('.bk') as HTMLElement).onclick = close; ui.focusNav(m);

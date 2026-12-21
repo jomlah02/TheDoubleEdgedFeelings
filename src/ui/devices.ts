@@ -20,7 +20,7 @@ export class Devices {
   }
   time(v: string) { if (this.chat) { this.chat.time = v; this.chat.el.querySelector('time')!.textContent = v; } }
   status(p: Pair) { if (this.chat) { this.chat.status = p; this.relabel(); } }
-  private add(who: 'in' | 'out' | 'sys', text: Pair) { const c = this.chat!; const el = $(`<div class="m ${who}"><span></span>${who === 'sys' ? '' : `<time>${c.time}</time>`}</div>`); el.querySelector('span')!.textContent = tr(text); c.list.append(el); c.msgs.push({ who, text, time: c.time, el }); c.list.scrollTop = c.list.scrollHeight; if (who !== 'sys') this.ui.log.push({ who: who === 'in' ? c.who : 'yuer', text, think: false }); return el; }
+  private add(who: 'in' | 'out' | 'sys', text: Pair) { const c = this.chat!; const el = $(`<div class="m ${who}"><span></span>${who === 'sys' ? '' : `<time>${c.time}</time>`}</div>`); el.querySelector('span')!.textContent = tr(text); c.list.append(el); c.msgs.push({ who, text, time: c.time, el }); c.list.scrollTop = c.list.scrollHeight; if (who !== 'sys') this.ui.catat({ who: who === 'in' ? c.who : 'yuer', text, think: false, hp: true }); return el; }
   private next(baca = .5) { return until(dt => this.ui.skip || input.ok() || (this.ui.fast && (baca -= dt) <= 0)); }
   // Menunggu pemain selalu disertai tulisan, supaya tidak dikira macet.
   private async waitHint(baca = .8) { const c = this.chat!, h = $(`<div class="hint type send">${t(document.documentElement.dataset.input === 'touch' ? 'goTouch' : 'goHint')}</div>`); c.el.classList.add('waiting'); c.el.querySelector('footer')!.before(h); c.list.scrollTop = c.list.scrollHeight; try { await this.next(baca); } finally { h.remove(); c.el.classList.remove('waiting'); } }

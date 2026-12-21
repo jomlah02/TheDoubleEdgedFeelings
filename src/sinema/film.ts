@@ -2,6 +2,7 @@
 import { $, Abort, clock, settings, sleep, until } from '../core/core';
 import { load, manifest, pic, type World } from '../game/world';
 import type { UI } from '../ui/ui';
+import { gantiNama } from '../data/nama';
 
 const LAJU = 5.234; // kotak per detik, sama dengan tempo lagu tema
 type Alat = typeof import('./cerita') & typeof import('./mesin');
@@ -17,7 +18,7 @@ export class Film {
   private async siapkan(dari: number, o: Pilihan) {
     const m = this.m = await ambilAlat(), L: string[] = []; for (const b in manifest.bg) manifest.bg[b].layers.forEach(l => L.push(`bg/${b}_${l}.png`)); for (const c in manifest.chars) for (const f of manifest.chars[c].fits) L.push(`characters/${c}/sprite_${f}.png`);
     if ((await Promise.all(L.map(load))).some(i => !i)) throw new Error('gambar belum lengkap');
-    const hp = matchMedia('(pointer: coarse)').matches, k = this.k = Math.max(3, Math.min(hp ? 4 : 6, Math.round(this.w.out.width / 320))); m.siapkanLayar(k, hp ? 9e7 : 1.8e8, pic); m.atur.lagu = false; m.atur.mutu = 'low'; m.atur.en = settings.lang === 'en'; m.atur.gerbang = o.gerbang === undefined ? null : { x: o.gerbang, g: dari }; return m;
+    const hp = matchMedia('(pointer: coarse)').matches, k = this.k = Math.max(3, Math.min(hp ? 4 : 6, Math.round(this.w.out.width / 320))); m.siapkanLayar(k, hp ? 9e7 : 1.8e8, pic); m.atur.lagu = false; m.atur.nama = gantiNama; m.atur.mutu = 'low'; m.atur.en = settings.lang === 'en'; m.atur.gerbang = o.gerbang === undefined ? null : { x: o.gerbang, g: dari }; return m;
   }
   /** Menggambar adegannya di luar layar lebih dulu, satu per satu, supaya waktu tayang tidak tersendat. */
   async hangatkan(dari: number, sampai: number, o: Pilihan) {

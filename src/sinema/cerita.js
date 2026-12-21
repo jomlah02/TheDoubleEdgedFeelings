@@ -2,7 +2,7 @@
 // Babak lagu: intro 0, verse 16, bridge 144, reff 208, solo 336, jeda 400, verse 416, bridge 480, reff 544, penutup 672.
 import { atur, K, VW, VH, INK, PAPER, o, detik, lin, mix, ease, keluar, masuk, lentur, clamp, E, jalan, JALAN, LARI, dunia, orang, teks, kotakIsi, tempel, potong, ke, isi, warnai, bicara, simpan } from './mesin.js';
 import { A, pilih, girang, bulat, hp, FW, FH, foto, taruh, meja, mini, belah, ubin, judul, kertas, tulisan } from './alat.js';
-const T = (id, en) => atur.en ? en : id;
+const T = (id, en) => atur.nama(atur.en ? en : id);
 
 const sd = { fit: 'sd' }, rumah = { fit: 'casual' }, pesta = { fit: 'formal' }, bangku = { seat: true, behind: true, y: 136 }, sofa = { seat: true, y: 126 }, kiri = { dir: -1 };
 const S = [], ad = (g0, fn) => S.push([g0, fn]);

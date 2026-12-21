@@ -24,9 +24,9 @@ export class Runner {
     try {
       for (; i < this.sections.length && this.running; i++) {
         const s = this.sections[i]; this.section = s.id; if (writeSave({ v: 1, sec: s.id, flags: [...this.flags], at: Date.now() })) this.ui.saved(); markProgress(s.id, [...this.flags]);
-        this.preload(s.nodes); if (this.sections[i + 1]) this.preload(this.sections[i + 1].nodes); this.ui.bagian(s.title); await this.exec(s.nodes); this.ui.setCine(false);
+        this.preload(s.nodes); if (this.sections[i + 1]) this.preload(this.sections[i + 1].nodes); this.ui.bagian(s.title); this.ui.masuk(s.id); await this.exec(s.nodes); this.ui.setCine(false);
       }
-      if (this.running) { this.running = false; this.onEnd(); }
+      if (this.running) { this.running = false; this.ui.masuk(''); this.onEnd(); }
     } catch (e) { if (e instanceof Abort) return; this.running = false; console.error(e); this.onError(e); }
   }
   preload(nodes: Node[]) { let fit = 'smp'; walk(nodes, n => { if (n.t === 'cmd' && n.name === 'scene') void loadBg(n.args[0]); if (n.t === 'cmd' && n.name === 'put') { fit = n.kv.fit || 'smp'; void load(spriteP(n.args[0], fit)); void load(portraitP(n.args[0], fit)); } }); }

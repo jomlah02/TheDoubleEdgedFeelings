@@ -1,13 +1,13 @@
 // Antarmuka modern (DOM) di atas kanvas piksel.
 import { $, clock, esc, input, onLang, settings, sleep, t, tr, until, type Key } from '../core/core';
 import { sfx } from '../core/audio';
-import type { Pair } from '../story/parser';
+import type { Pair, Section } from '../story/parser';
 import { VH, VW, portraitReady, type World } from '../game/world';
 import { faceOf, speaker } from '../data/cast';
+import { bukaRiwayat, simpanRiwayat, type LogItem } from './riwayat';
 
-export interface LogItem { who: string; text: Pair; think: boolean }
 export class UI {
-  stage: HTMLElement; world!: World; log: LogItem[] = []; fast = false; skip = false; cine = false; exploring = false; objective: Pair | null = null; onTap: ((x: number, y: number) => void) | null = null; tc: CanvasRenderingContext2D; covered = false;
+  stage: HTMLElement; world!: World; log: LogItem[] = []; sections: Section[] = []; bagianKini = ''; fast = false; skip = false; cine = false; exploring = false; objective: Pair | null = null; onTap: ((x: number, y: number) => void) | null = null; tc: CanvasRenderingContext2D; covered = false;
   onPortrait: (id: string, expr: string) => boolean = () => false; dlg: HTMLElement; private cur: { who: string; text: Pair; think: boolean } | null = null; private shown = 0; private promptFor: (() => string) | null = null; barks = new Map<string, { el: HTMLElement; t: number }>();
   constructor(root: HTMLElement) {
     this.stage = root;
@@ -39,7 +39,7 @@ export class UI {
   // ---------- dialog ----------
   private drawLine() { if (!this.cur) return; const { who, text, think } = this.cur, n = speaker(who), s = tr(text), p = this.dlg.querySelector('p')!; this.dlg.querySelector('.name')!.textContent = think ? t('inner') : n ? n.name : ''; this.dlg.style.setProperty('--c', n?.color || '#c9cede'); this.dlg.classList.toggle('think', think); this.dlg.classList.toggle('narr', !n); this.dlg.classList.toggle('right', !!n && who !== 'yuer' && !think); const k = Math.min(s.length, Math.floor(this.shown)); p.innerHTML = esc(s.slice(0, k)) + `<span class="ghost">${esc(s.slice(k))}</span>`; }
   async say(who: string, expr: string, text: Pair, think: boolean, fit: string) {
-    this.log.push({ who, text, think }); if (this.log.length > 250) this.log.shift(); if (this.skip) return;
+    this.catat({ who, text, think, expr, fit }); if (this.skip) return;
     const c = this.cur = { who, text, think }; this.shown = 0; const inCall = this.onPortrait(think ? '' : who, think ? '' : expr); this.world.say(think ? null : who);
     const sp = speaker(who), fid = faceOf(who); if (!inCall && !think && sp?.portrait) { const w8 = portraitReady(fid, fit); if (w8) await w8; if (this.cur !== c) return; const p = this.world.portrait, side = who === 'yuer' ? 1 : -1; this.world.portrait = { id: fid, expr, fit, side, dim: false, t: p && p.id === fid ? 1 : 0 }; } else this.world.portrait = null;
     this.dlg.classList.add('show'); this.dlg.classList.remove('done'); this.drawLine(); let hold = 0, blip = 0;
@@ -64,7 +64,7 @@ export class UI {
   // Nama sub-bab: muncul sebentar di pojok begitu layar terbuka.
   private bab = 0; film = false; bagian(p: Pair | null) { const e = this.q('.bagian'); e.classList.remove('show'); this.bab = p ? 4.4 : 0; if (p) e.textContent = tr(p); }
   toast(k: Key) { const e = $(`<div class="toast" role="status"></div>`); e.textContent = t(k); this.stage.append(e); setTimeout(() => e.remove(), 5200); }
-  bark(who: string, text: Pair, d = 2.6) { d = Math.max(d, 1.6 + tr(text).length * .07); this.barks.forEach(b => b.el.remove()); this.barks.clear(); const el = $(`<div class="bark"></div>`); el.textContent = tr(text); this.q('.barks').append(el); this.barks.set(who, { el, t: d }); this.log.push({ who, text, think: false }); return d; }
+  bark(who: string, text: Pair, d = 2.6) { d = Math.max(d, 1.6 + tr(text).length * .07); this.barks.forEach(b => b.el.remove()); this.barks.clear(); const el = $(`<div class="bark"></div>`); el.textContent = tr(text); this.q('.barks').append(el); this.barks.set(who, { el, t: d }); this.catat({ who, text, think: false }); return d; }
   update(dt: number) {
     if (this.bab > 0 && !this.covered && !this.film) { this.bab -= dt; this.q('.bagian').classList.toggle('show', this.bab > 0 && this.bab < 4); }
     const W = this.world, w = VW / W.zoom, h = VH / W.zoom; for (const [id, b] of this.barks) { b.t -= dt; const a = W.actors.get(id); if (b.t <= 0 || !a) { b.el.remove(); this.barks.delete(id); continue; } b.el.style.left = Math.max(9, Math.min(91, (a.x - (W.camX - w / 2)) / w * 100)) + '%'; b.el.style.top = (a.y - 72 - (180 - h)) / h * 100 + '%'; }
@@ -94,6 +94,9 @@ export class UI {
   modal(cls: string, html: string, onClose?: () => void) { const was = clock.paused; clock.paused = true; input.flush(); const m = $(`<div class="modal ${cls}" role="dialog" aria-modal="true"><div class="box">${html}</div></div>`); const prev = document.activeElement as HTMLElement | null; this.stage.append(m); this.modals.push({ m, close: () => { } }); const me = this.modals[this.modals.length - 1]; me.close = () => { this.modals.splice(this.modals.indexOf(me), 1); m.remove(); clock.paused = was; input.flush(); sfx('back'); prev?.focus?.({ preventScroll: true }); onClose?.(); }; this.focusNav(m); return { m, close: me.close }; }
   modals: { m: HTMLElement; close: () => void }[] = [];
   closeTop() { const x = this.modals[this.modals.length - 1]; if (x) x.close(); return !!x; }
-  showLog() { const draw = () => this.log.map(l => { const s = speaker(l.who); return `<li class="${l.think ? 'think' : ''}">${s ? `<b style="color:${s.color}">${esc(l.think ? t('inner') : s.name)}</b>` : ''}<span>${esc(tr(l.text))}</span></li>`; }).join('') || `<li><span>${t('logEmpty')}</span></li>`; const { m, close } = this.modal('log', `<header><h3>${t('logTitle')}</h3><button type="button" class="x">${t('close')}</button></header><ol tabindex="0">${draw()}</ol>`); const ol = m.querySelector('ol')!; ol.scrollTop = ol.scrollHeight; (m.querySelector('.x') as HTMLElement).onclick = close; ol.addEventListener('keydown', e => e.stopPropagation()); }
+  catat(l: Omit<LogItem, 'sec'>) { this.log.push({ sec: this.bagianKini, ...l }); }
+  // Masuk bagian baru: yang sudah selesai disimpan, catatan lama bagian ini diganti dengan yang sedang dimainkan.
+  masuk(sec: string) { this.log = this.log.filter(l => l.sec !== sec); simpanRiwayat(this.log); this.bagianKini = sec; }
+  showLog() { bukaRiwayat(this); }
   confirm(title: Key, body: Key, yes: Key, no: Key = 'cancel'): Promise<boolean> { return new Promise(ok => { let r = false; const { m, close } = this.modal('ask', `<h3>${t(title)}</h3><p>${t(body)}</p><footer><button type="button" class="no">${t(no)}</button><button type="button" class="yes pri">${t(yes)}</button></footer>`, () => ok(r)); (m.querySelector('.no') as HTMLElement).onclick = close; (m.querySelector('.yes') as HTMLElement).onclick = () => { r = true; close(); }; }); }
 }

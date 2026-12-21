@@ -1,4 +1,5 @@
 // Inti: pengaturan, bahasa, simpanan, masukan, dan jam permainan yang bisa dijeda/dibatalkan.
+import { gantiNama } from '../data/nama';
 import id from '../locales/id';
 import en from '../locales/en';
 import type { Pair } from '../story/parser';
@@ -18,7 +19,7 @@ export function setSetting<K extends keyof Settings>(k: K, v: Settings[K]) { set
 // ---------- bahasa ----------
 export type Key = keyof typeof id;
 export function t(k: Key, v?: Record<string, string | number>): string { let s: string = (settings.lang === 'en' ? (en as Partial<Record<Key, string>>)[k] : undefined) ?? id[k]; if (v) for (const a in v) s = s.replace(`{${a}}`, String(v[a])); return s; }
-export const tr = (p: Pair) => (settings.lang === 'en' && p[1]) || p[0];
+export const tr = (p: Pair) => gantiNama((settings.lang === 'en' && p[1]) || p[0]);
 
 // ---------- simpanan ----------
 export interface Save { v: 1; sec: string; flags: string[]; at: number }
